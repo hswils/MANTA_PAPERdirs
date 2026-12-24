@@ -1,0 +1,30 @@
+# host: perlmutter
+# total nodes: 1
+# processors per node: 128
+using accurate nodes: True
+# time (in seconds since the | available | allocated | percent allocated | processes | percent used | notes 
+#   resource manager started |           |           |                   |           |              |
+#-----------------------------------------------------------------------------------------------------------
+                     2.91100 |       128 |         0 |              0.00 |         0 |        0.00  #  initial state of resources
+                    23.38135 |         0 |       128 |            100.00 |         1 |        0.78  #  allocation for task 1 using whole nodes
+                    24.55406 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 1
+                    26.10719 |         0 |       128 |            100.00 |        24 |       18.75  #  allocation for task 2 using whole nodes
+                   411.10969 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 2
+                   414.92933 |         0 |       128 |            100.00 |       126 |       98.44  #  allocation for task 3 using whole nodes
+                   469.03841 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 3
+                   470.35480 |         0 |       128 |            100.00 |        24 |       18.75  #  allocation for task 4 using whole nodes
+                   852.04928 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 4
+                   855.69255 |         0 |       128 |            100.00 |       126 |       98.44  #  allocation for task 5 using whole nodes
+                   908.79036 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 5
+                   910.06473 |         0 |       128 |            100.00 |        24 |       18.75  #  allocation for task 6 using whole nodes
+                  1293.68406 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 6
+                  1297.36951 |         0 |       128 |            100.00 |       126 |       98.44  #  allocation for task 7 using whole nodes
+                  1349.84646 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 7
+                  1351.12270 |         0 |       128 |            100.00 |        24 |       18.75  #  allocation for task 8 using whole nodes
+                  1736.67187 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 8
+                  1740.30032 |         0 |       128 |            100.00 |       126 |       98.44  #  allocation for task 9 using whole nodes
+                  1792.61937 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 9
+                  1793.89880 |         0 |       128 |            100.00 |        24 |       18.75  #  allocation for task 10 using whole nodes
+                  2177.84798 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 10
+                  2181.51739 |         0 |       128 |            100.00 |       126 |       98.44  #  allocation for task 11 using whole nodes
+                  2234.19593 |       128 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 11

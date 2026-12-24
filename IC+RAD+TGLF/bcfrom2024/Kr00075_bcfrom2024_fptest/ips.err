@@ -1,0 +1,6 @@
+NCAPTC: : NetCDF: Variable not found
+Warning: ieee_overflow is signaling
+Warning: ieee_underflow is signaling
+Warning: ieee_inexact is signaling
+FORTRAN STOP
+/global/common/software/atom/perlmutter/binaries/geqxpl/default/geqxpl: error while loading shared libraries: libnetcdf_gnu_91.so.19: cannot open shared object file: No such file or directory
