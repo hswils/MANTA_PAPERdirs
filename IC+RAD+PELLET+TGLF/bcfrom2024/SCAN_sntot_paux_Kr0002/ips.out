@@ -1,0 +1,101 @@
+cmd = /global/common/software/atom/perlmutter/cesol/conda/dev/bin/ips.py --simulation=/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/dakota_bridge_2346554.conf --platform=/global/common/software/atom/perlmutter/cesol/conda/dev/template/machine_config/perlmutter_cpu.conf --verbose --log=ips_sweep.log
+Aug 10 2026 18:44:07  Launched IPS
+Aug 10 2026 18:44:07  0 ips_dakota_dynamic connecting to IPS dakota bridge <class 'FileNotFoundError'> [Errno 2] No such file or directory
+Starting IPS 0.8.1
+IPS SLURM_NODES =  [('nid005652', 256), ('nid006757', 256), ('nid006758', 256), ('nid006759', 256), ('nid006760', 256), ('nid006761', 256), ('nid006762', 256), ('nid006763', 256), ('nid006764', 256)]
+Aug 10 2026 18:44:08  About to Create Listener /tmp/ips_dynamic_2346554.tmp
+Aug 10 2026 18:44:08  Created Listener /tmp/ips_dynamic_2346554.tmp
+Aug 10 2026 18:44:12  ips_dakota_dynamic received response from IPS  {'SIMSTATUS': 'ACK'}
+Aug 10 2026 18:44:12  Launched DAKOTA
+Redirecting stdout for fastran_FPP_000001_2346554_0000 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/fastran_FPP_000001_2346554_0000.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_2346554_0001 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/fastran_FPP_000001_2346554_0001.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_2346554_0002 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/fastran_FPP_000001_2346554_0002.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_2346554_0003 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/fastran_FPP_000001_2346554_0003.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_2346554_0004 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/fastran_FPP_000001_2346554_0004.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_2346554_0005 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/fastran_FPP_000001_2346554_0005.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_2346554_0006 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/fastran_FPP_000001_2346554_0006.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_2346554_0007 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/fastran_FPP_000001_2346554_0007.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_2346554_0008 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/fastran_FPP_000001_2346554_0008.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Aug 10 2026 19:18:39  Received status = END, returning from dakota_bridge.
+Aug 10 2026 19:18:39  ips_dakota_dynamic received response from IPS  {'SIMSTATUS': 'ACK'}

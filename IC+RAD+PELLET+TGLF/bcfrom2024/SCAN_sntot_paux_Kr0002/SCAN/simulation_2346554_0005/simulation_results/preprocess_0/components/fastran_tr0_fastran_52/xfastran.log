@@ -1,0 +1,67 @@
+========================================================================
+= FASTRAN
+
+nonlinear model = 1
+ichi = 1
+ineo = 0
+reading state...
+read formatted input, inprof...
+init geometry...
+read formatted input, inmetric...
+nrho in inmetric = 101
+rhob in inmetric = 1.272276e+00
+solve avg grad-shafranv...
+solve_avg_gs::Ip_temp = 2.816418e+00 
+solve_avg_gs::Ip      = 1.000000e+01 
+>>> tau_he = 5.000000, nhe(0)=3.779106e+00
+
+ plasma volume = 151.749189
+ stored energy(e,i,b,a) = 9.595143e+01 8.667856e+01 0.000000e+00 0.000000e+00
+ betan = 2.039778
+*power
+ Pnb(e,i) = 0.000000e+00 0.000000e+00
+ Prf(e,i) = 0.000000e+00 0.000000e+00
+ Prad     = -1.891864e+01 
+ Pei      = 0.000000e+00 
+ Pfuse    = 1.056977e+02 
+ Pfusi    = 4.389278e+01 
+ Poh      = 0.000000e+00 
+*confinement time
+ taut, tauITER98y2, H98y2 : 1.397623e+00 1.146346e+00 1.219198e+00
+ taue, taui : 1.105698e+00 1.974779e+00
+ taut, tau89, H89 : 1.397623e+00 6.136072e-01 2.277716e+00
+*temperature
+ nea, nebar : 2.055059e+01 2.349062e+01 
+ tea, tia : 1.113663e+01 1.113663e+01 (1.000000e+00)
+ te0, ti0 : 2.802534e+01 2.802534e+01 (1.000000e+00)
+ Sn : 0.000000e+00 
+*current balance
+ Ip,Ibs,Inb,Irf: 1.000000e+01 3.216927e+00 0.000000e+00 0.000000e+00
+ fni,fbs: 0.322 0.322
+
+ plasma volume = 151.749189
+ stored energy(e,i,b,a) = 9.595143e+01 8.667856e+01 0.000000e+00 0.000000e+00
+ betan = 2.039778
+*power
+ Pnb(e,i) = 0.000000e+00 0.000000e+00
+ Prf(e,i) = 0.000000e+00 0.000000e+00
+ Prad     = -1.891864e+01 
+ Pei      = 0.000000e+00 
+ Pfuse    = 1.056977e+02 
+ Pfusi    = 4.389278e+01 
+ Poh      = 0.000000e+00 
+*confinement time
+ taut, tauITER98y2, H98y2 : 1.397623e+00 1.146346e+00 1.219198e+00
+ taue, taui : 1.105698e+00 1.974779e+00
+ taut, tau89, H89 : 1.397623e+00 6.136072e-01 2.277716e+00
+*temperature
+ nea, nebar : 2.055059e+01 2.349062e+01 
+ tea, tia : 1.113663e+01 1.113663e+01 (1.000000e+00)
+ te0, ti0 : 2.802534e+01 2.802534e+01 (1.000000e+00)
+ Sn : 0.000000e+00 
+*current balance
+ Ip,Ibs,Inb,Irf: 1.000000e+01 3.216927e+00 0.000000e+00 0.000000e+00
+ fni,fbs: 0.322 0.322
+ ELAPASED TIME = 0 sec
+
+finalize

@@ -1,0 +1,2511 @@
+fastran_init.init() started
+state_files: s000001.00001 g000001.00001 i000001.00001
+create null s000001.00001
+create null g000001.00001
+create null i000001.00001
+fastran_init.step() started
+tokamak_id = FPP
+shot_number = 000001
+INPUT_DIR = /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/input
+model_beam = 0
+start dakota update
+update_namelist called
+instate R0 updated
+instate A0 updated
+instate KAPPA updated
+instate DELTA updated
+instate B0 updated
+instate IP updated
+instate XMID updated
+instate XWID updated
+instate H98_TARGET updated
+instate_method: model
+Shape from instate data array
+ne from model profile, ped
+te from model profile, ped
+ti from model profile, ped
+density_beam from model profile, parab
+j_tot from model profile, parab
+omega from model profile, parab
+zeff from model profile, const
+tbeami from model profile, const
+density_alpha from model profile, zero
+walpha from model profile, zero
+wbeam from the model profile
+density_model = 1: impurity = f*ne
+init from instate: instate
+11.0 4.55 1.2000000000000002 1.3648990770545528 -0.45664330874377446
+usng analytic volume
+end
+rho_rad prad 100 100
+integrated :  0.0
+rho pohme 100 100
+integrated :  0.0
+Icurt=2.888e+00MA
+rho_nbi pbe 100 100
+integrated :  0.0
+rho_nbi pbi 100 100
+integrated :  0.0
+rho_nbi sbedep 100 100
+integrated :  0.0
+rho_nbi tqbe 100 100
+integrated :  0.0
+Icurbeam=0.000e+00MA
+rho_ecrf peech 100 100
+integrated :  0.0
+rho_icrf picrf_totals 9 100
+integrated :  0.0
+rho_icrf picrf_totals 9 100
+integrated :  0.0
+Icurech=0.000e+00MA
+Icurich=0.000e+00MA
+fastran_init.finalize() called
+********************************************************************************
+FASTRAN DIRVER INIT
+PORTS (all) = ['INIT', 'DRIVER', 'EQ0', 'TR0', 'RAD', 'PELLET', 'IC', 'EQ', 'TR']
+PORTS = ['INIT', 'DRIVER', 'EQ0', 'TR0', 'RAD', 'PELLET', 'IC', 'EQ', 'TR']
+SIMULATION_MODE = NORMAL
+*** t0 = 0
+EQ0 init ********
+>>> efit.init() started
+INPUT: SCALE found 1 , mapped value =  enabled
+INPUT: R0_SCALE found 1.7 , mapped value =  1.7
+INPUT: B0_SCALE found 2.0 , mapped value =  2.0
+efit time = 1
+init_run =  1
+force free
+scaled  1.7 2.0
+NCAPTC: : NetCDF: Variable not found
+Warning: ieee_overflow is signaling
+Warning: ieee_underflow is signaling
+Warning: ieee_inexact is signaling
+FORTRAN STOP
+ps_update disabled
+Icurt=2.862e+00MA
+TR0 init ********
+fastran.init() entered
+RAD init ********
+radiation.init() started
+model_beam = 0
+[74 36  2  2]
+z_imp = 74, spec = tungsten
+[5.e+16]
+1000000000000000.0 1e+21
+1.0 49999.9995007974
+z_imp = 36, spec = krypton
+[5.e+16]
+1e+16 1e+21
+1.0 49999.9995007974
+z_imp = 2, spec = helium
+[5.e+16]
+49999999500797.3 2.0000000199681083e+21
+0.2000921266122983 15006.865839882254
+z_imp = 2, spec = helium
+[5.e+16]
+49999999500797.3 2.0000000199681083e+21
+0.2000921266122983 15006.865839882254
+PELLET init ********
+pellet_model.init() called
+IC init ********
+toric.init() called
+('touching ', 'torica.inp')
+('touching ', 'machine.inp')
+('touching ', 'log.toric')
+('touching ', 'toric.nc')
+('touching ', 'profstat.dat')
+('touching ', 'equigs.data')
+('touching ', 'equidt.data')
+('touching ', 'toric_cfg.nc')
+EQ init ********
+>>> efit.init() started
+INPUT: SCALE found 1 , mapped value =  enabled
+INPUT: R0_SCALE found 1.7 , mapped value =  1.7
+INPUT: B0_SCALE found 2.0 , mapped value =  2.0
+efit time = 6
+init_run =  0
+TR init ********
+fastran.init() entered
+nstep_pre: 1
+
+========================================================================
+= fastran driver: preprocess iteration number =  0
+
+EQ0 step
+>>> efit.step() started
+INPUT: PRESSURE found kinetic , mapped value =  kinetic
+INPUT: RELAX_PROFILE not found, use default value: 0
+INPUT: RELAX_METRIC not found, use default value: 0.5
+INPUT: BETAN_TARGET not found, use default value: -1.0
+model_pressure = kinetic
+betan = 2.14295227526286
+INPUT: TOPOLOGY found DN , mapped value =  DN
+INPUT: ERROR not found, use default value: 1.0e-4
+INPUT: MAX_EFIT_ERROR not found, use default value: 0.1
+init_run_step = 0
+niter =  10
+*** generate kfile 0
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+ip, ip cal, ip/(ip cal) = 10.000 2.863 3.493
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+run efit
+efit, subprocess
+elapsed time =  0.373  1.318
+error_efit = 9.082e-05
+*** generate kfile 1
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 2.896 3.453
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.12465142570378075
+diff_f = 0.5767732028007083
+run efit
+efit, subprocess
+elapsed time =  0.419  1.411
+error_efit = 8.982e-05
+*** generate kfile 2
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 2.893 3.456
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.11196503207250248
+diff_f = 0.5493419224786484
+run efit
+efit, subprocess
+elapsed time =  0.409  1.302
+error_efit = 7.068e-05
+*** generate kfile 3
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 2.877 3.476
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.07565809216784458
+diff_f = 0.350711380229973
+run efit
+efit, subprocess
+elapsed time =  0.414  1.191
+error_efit = 9.27e-05
+*** generate kfile 4
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 2.859 3.498
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.044596025209115306
+diff_f = 0.19362062570116295
+run efit
+efit, subprocess
+elapsed time =  0.407  1.253
+error_efit = 9.141e-05
+*** generate kfile 5
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 2.844 3.516
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.02408589791757643
+diff_f = 0.10151445325829765
+run efit
+efit, subprocess
+elapsed time =  0.411  1.238
+error_efit = 7.8e-05
+*** generate kfile 6
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 2.834 3.529
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.012278712795993107
+diff_f = 0.05243109058444273
+run efit
+efit, subprocess
+elapsed time =  0.406  1.236
+error_efit = 9.419e-05
+*** generate kfile 7
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 2.827 3.538
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.006106683750730627
+diff_f = 0.027178112053956732
+run efit
+efit, subprocess
+elapsed time =  0.405  1.324
+error_efit = 5.625e-05
+*** generate kfile 8
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 2.822 3.543
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.002994391188080465
+diff_f = 0.014270616238280614
+run efit
+efit, subprocess
+elapsed time =  0.431  1.252
+error_efit = 8.116e-05
+*** generate kfile 9
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 2.820 3.547
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.001503415808987572
+diff_f = 0.007877464176823303
+converged
+Icurt=2.817e+00MA
+EQ0 step finished
+TR0 step
+fastran.step() entered
+update_next = disabled
+update_instate =  True
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+model_beam = 0
+dump_vol_profile : rho_nbi pbe 0.0
+dump_vol_profile : rho_nbi pbi 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_fus pfuse 0.0
+dump_vol_profile : rho_fus pfusi 0.0
+dump_vol_profile : rho_fus pfusth 0.0
+dump_vol_profile : rho_ecrf peech 0.0
+dump_vol_profile : rho_icrf picrf_totals 0.0
+dump_vol_profile : rho_lhrf pelh 0.0
+S_name =  ['e                               ' 'D                               '
+ 'T                               ' 'W                               '
+ 'Kr                              ' 'He3                             '
+ 'He4                             ']
+0 e                               
+1 D                               
+processing 1 D                               
+dump_vol_profile : rho_icrf picrf_totals 0.0
+2 T                               
+processing 2 T                               
+dump_vol_profile : rho_icrf picrf_totals 0.0
+3 W                               
+processing 3 W                               
+dump_vol_profile : rho_icrf picrf_totals 0.0
+4 Kr                              
+processing 4 Kr                              
+dump_vol_profile : rho_icrf picrf_totals 0.0
+5 He3                             
+processing 5 He3                             
+dump_vol_profile : rho_icrf picrf_totals 0.0
+6 He4                             
+processing 6 He4                             
+dump_vol_profile : rho_icrf picrf_totals 0.0
+dump_vol_profile : rho_lhrf pilh 0.0
+dump_vol_profile : rho_nbi tqbe 0.0
+dump_vol_profile : rho_nbi tqbi 0.0
+dump_vol_profile : rho_nbi tqbjxb 0.0
+dump_vol_profile : rho_nbi tqbth 0.0
+dump_vol_profile : rho_nbi sbedep 0.0
+dump_vol_profile : rho_nbi sbehalo 0.0
+dump_vol_profile : rho sn_trans 0.0
+dump_vol_profile : rho_rad prad 0.0
+dump_vol_profile : rho pohme 0.0
+/global/common/software/atom/perlmutter/binaries/fastran/default/xfastran_ver1.07
+ncpu =  1
+n1d  =  1
+nky  =  1
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+nspec_th = 6
+Icurt=1.000e+01MA
+Icurr_bootstrap=3.214e+00MA
+Icurr_ohmic=0.000e+00MA
+rho_fus pfuse 100 100
+integrated :  105721117.9565681
+rho_fus pfusi 100 100
+integrated :  43902266.815212846
+model_beam = 0
+density_model = 1: impurity = f*ne
+He profile found
+TR0 step finished
+number of iteration : 5
+
+========================================================================
+= fastran driver: iteration number =  0
+
+RAD step
+radiation.step() started
+model_beam = 0
+0 [63680.54669417 63680.54669417 63525.02484792 63360.68643506
+ 63187.99920064 63007.44019592 62819.49253252 62624.6421173
+ 62423.37484436 62216.17323459 62003.5134104  61785.86214939
+ 61563.67373613 61337.38678919 61107.42150563 60874.1658298
+ 60637.93145195 60398.97481316 60157.5041478  59913.67485122
+ 59667.58509123 59419.27102118 59168.70206955 58915.77573318
+ 58660.31280862 58402.05188276 58140.66020074 57875.83912506
+ 57607.27207909 57334.56928091 57057.2637067  56774.80665816
+ 56486.56374513 56191.81072392 55889.7344981  55579.69203788
+ 55261.36990096 54934.46147612 54598.63805727 54253.54839362
+ 53898.81820552 53534.05652579 53159.21497304 52774.82398838
+ 52381.53074694 51980.05780097 51571.20449447 51155.85116609
+ 50735.24418398 50311.31132714 49886.20477907 49462.24147394
+ 49041.9067799  48627.93341165 48223.7902726  47833.4305475
+ 47461.07497793 47111.22769804 46788.6960935  46498.60813237
+ 46246.45353911 46038.13171463 45879.98533486 45777.43122875
+ 45733.88887035 45752.84407268 45838.09832643 45991.00670782
+ 46203.46990411 46464.40864173 46761.42139235 47076.33823501
+ 47374.24117134 47613.64614256 47749.82222362 47746.23850923
+ 47587.02466946 47259.8975428  46756.69695498 46116.36193474
+ 45416.52542868 44733.56396103 44141.9786067  43720.67116484
+ 43554.32844215 43741.71073223 44343.16543573 45390.72070522
+ 46981.64667966 49185.56986242 51763.64850156 53888.88788462
+ 54231.32923291 51877.76560312 48372.32090134 47379.15478077
+ 49903.89717894 43203.58767337 26571.70561998 37837.19010683
+  4164.69791119]
+1 [226161.03965504 226161.03965504 225368.80205926 224522.59975807
+ 223623.83974729 222673.94870283 221674.36847303 220626.5514458
+ 219531.9574181  218392.04857247 217208.28551298 215982.12362712
+ 214715.00873212 213408.37259614 212063.62993625 210682.16413068
+ 209265.28674604 207814.25526721 206330.27787767 204814.50791342
+ 203268.03893677 201691.89915971 200087.04618588 198454.36051914
+ 196794.64093862 195108.59750492 193396.86509568 191660.12350778
+ 189899.03852665 188114.19746724 186306.10551452 184475.18015544
+ 182621.74712528 180746.03584499 178848.18024143 176928.49761797
+ 174987.65998712 173026.3448363  171045.20396887 169044.86272425
+ 167025.91890887 164988.95020192 162934.92610124 160865.47729408
+ 158782.36114352 156687.41378326 154582.5502268  152469.76854543
+ 150351.43712916 148230.61391886 146110.58167149 143994.78699012
+ 141886.84284092 139790.62808681 137710.91244188 135653.02146694
+ 133622.54989712 131625.37470637 129667.7053706  127756.26791353
+ 125898.22203425 124101.13091748 122372.99103138 120720.954871
+ 119150.32094326 117666.44296638 116274.95480118 114979.12187357
+ 113773.1076066  112648.10746425 111593.90062459 110594.47691834
+ 109617.2544634  108622.95494088 107568.79878073 106420.13413097
+ 105163.0437151  103786.6777447  102283.57739625 100692.81860389
+  99091.23340822  97552.73562148  96147.34311561  94947.28181501
+  94027.81290384  93475.57124716  93337.24980167  93633.47134072
+  94461.59231182  95922.20070029  97880.38550147  99773.11858307
+ 100870.17710994 101557.55798524 106119.18766941 123211.121776
+ 141445.46463188 127177.28444132 124171.9824273  303495.98744611
+ 111669.83650457]
+2 [239119.51499386 239119.51499386 238284.13134631 237391.78304774
+ 236443.93397577 235442.06847646 234387.68679206 233282.30035598
+ 232127.4286759  230924.5942137  229675.3183853  228381.11790376
+ 227043.50036507 225663.95970144 224243.97319576 222784.98710181
+ 221288.37613922 219755.4612078  218187.51411154 216585.75195702
+ 214951.33221369 213285.34709104 211588.81825977 209862.69027502
+ 208107.82598056 206324.99941501 204514.90938531 202678.2994467
+ 200815.89903465 198928.35888553 197016.24741642 195080.04507037
+ 193120.14026359 191136.82479241 189130.29460849 187100.92866076
+ 185049.46023033 182976.62762287 180883.14301317 178769.69163886
+ 176636.93068311 174485.49669267 172316.41744738 170131.38136628
+ 167932.20291212 165720.77472202 163499.06763677 161269.13491522
+ 159033.39941032 156794.97285235 154557.19103116 152323.55284296
+ 150097.72276841 147839.69286438 145583.84352151 143351.05378995
+ 141147.00607563 138977.66272208 136849.31627272 134768.77351946
+ 132743.27257083 130780.4526942  128888.38406374 127074.29044357
+ 125343.53913906 123701.55007047 122154.02052561 120704.2763844
+ 119346.53815943 118072.05455833 116870.6533933  115726.36744322
+ 114606.65052504 113472.25054849 112280.40145769 110996.44757636
+ 109606.44385717 108099.47934676 106467.98720754 104750.86932877
+ 103024.69062364 101362.96649533  99835.13189924  98512.57249563
+  97469.35441211  96790.43750505  96520.21063542  96676.21015003
+  97351.81994429  98642.82935993 100409.12792539 102083.15388451
+ 102932.73468217 103347.04684186 107620.34683643 124425.64718734
+ 142394.25013693 127895.99520222 124702.08847431 303889.00085572
+ 112035.52398328]
+3 [320401.95033646 320401.95033646 319110.52994569 317726.16041644
+ 316250.44262459 314685.01868177 313031.57429379 311291.84031941
+ 309467.59587677 307560.66793164 305572.93166048 303506.31053959
+ 301362.77455403 299144.33738522 296853.05500899 294491.01131393
+ 292060.27738143 289562.92831344 287001.0461641  284376.71216878
+ 281691.99921471 278948.96324288 276149.63474942 273296.00839119
+ 270390.03533799 267433.61206152 264428.59105962 261376.89687684
+ 258280.46494457 255141.17366913 251960.83906527 248741.20683559
+ 245483.94718424 242190.64936091 238862.82193091 235502.17168494
+ 232110.77581916 228690.73328533 225244.13517704 221773.06561527
+ 218279.60243038 214765.82684677 211234.23712886 207688.02050797
+ 204130.52015589 200565.18931413 196995.59238567 193425.41024284
+ 189858.72742383 186300.35127975 182755.3455329  179228.9672953
+ 175726.66620822 172077.9323004  168419.31712878 164821.66028544
+ 161292.26730312 157838.64197698 154468.52455699 151190.06274252
+ 148011.71503964 144942.20666382 141990.54487865 139164.72741539
+ 136470.71879388 133914.34640349 131501.51366223 129235.54145924
+ 127110.42641007 125116.96942028 123244.32457519 121475.62613811
+ 119777.20928719 118108.49128854 116425.174793   114690.88649906
+ 112889.79408231 111008.94790081 109038.60981854 107015.39588585
+ 105013.48676742 103103.92786908 101353.60663392  99831.28749443
+  98608.34319308  97766.97483313  97348.77709451  97368.54659156
+  97917.19746526  99088.75566723 100742.78863663 102313.77793333
+ 103074.44320943 103420.43496472 107650.17597562 124434.31259986
+ 142395.83207395 127896.14307411 124702.09314858 303889.00087155
+ 112035.52398328]
+prad for Haley: [-0.32040195 -0.32040195 -0.31911053 -0.31772616 -0.31625044 -0.31468502
+ -0.31303157 -0.31129184 -0.3094676  -0.30756067 -0.30557293 -0.30350631
+ -0.30136277 -0.29914434 -0.29685306 -0.29449101 -0.29206028 -0.28956293
+ -0.28700105 -0.28437671 -0.281692   -0.27894896 -0.27614963 -0.27329601
+ -0.27039004 -0.26743361 -0.26442859 -0.2613769  -0.25828046 -0.25514117
+ -0.25196084 -0.24874121 -0.24548395 -0.24219065 -0.23886282 -0.23550217
+ -0.23211078 -0.22869073 -0.22524414 -0.22177307 -0.2182796  -0.21476583
+ -0.21123424 -0.20768802 -0.20413052 -0.20056519 -0.19699559 -0.19342541
+ -0.18985873 -0.18630035 -0.18275535 -0.17922897 -0.17572667 -0.17207793
+ -0.16841932 -0.16482166 -0.16129227 -0.15783864 -0.15446852 -0.15119006
+ -0.14801172 -0.14494221 -0.14199054 -0.13916473 -0.13647072 -0.13391435
+ -0.13150151 -0.12923554 -0.12711043 -0.12511697 -0.12324432 -0.12147563
+ -0.11977721 -0.11810849 -0.11642517 -0.11469089 -0.11288979 -0.11100895
+ -0.10903861 -0.1070154  -0.10501349 -0.10310393 -0.10135361 -0.09983129
+ -0.09860834 -0.09776697 -0.09734878 -0.09736855 -0.0979172  -0.09908876
+ -0.10074279 -0.10231378 -0.10307444 -0.10342043 -0.10765018 -0.12443431
+ -0.14239583 -0.12789614 -0.12470209 -0.303889   -0.11203552]
+rho_rad prad 100 100
+integrated :  23710991.284207743
+RAD step finished
+PELLET step
+pellet_model.init() started
+start dakota update
+INPELLET SN_TOTAL 0 updated
+npellet = 1
+sn_peak = [-1]
+xmid = [0.6]
+xwid = [0.1]
+[3.30567189e-10 5.99328542e-10 1.07578933e-09 1.91181806e-09
+ 3.36374405e-09 5.85944362e-09 1.01052456e-08 1.72541838e-08
+ 2.91674877e-08 4.88158304e-08 8.08871241e-08 1.32695185e-07
+ 2.15520203e-07 3.46559546e-07 5.51727714e-07 8.69618538e-07
+ 1.35703120e-06 2.09656308e-06 3.20688280e-06 4.85640948e-06
+ 7.28122687e-06 1.08081381e-05 1.58837945e-05 2.31107846e-05
+ 3.32914089e-05 4.74795634e-05 6.70406649e-05 9.37188529e-05
+ 1.29709765e-04 1.77736013e-04 2.41121119e-04 3.23856130e-04
+ 4.30651584e-04 5.66966021e-04 7.39001074e-04 9.53652524e-04
+ 1.21840679e-03 1.54117343e-03 1.93004650e-03 2.39299111e-03
+ 2.93745657e-03 3.56992324e-03 4.29539748e-03 5.11687599e-03
+ 6.03480834e-03 7.04659200e-03 8.14613918e-03 9.32355595e-03
+ 1.05649730e-02 1.18525626e-02 1.31647670e-02 1.44767526e-02
+ 1.57610876e-02 1.69886266e-02 1.81295662e-02 1.91546230e-02
+ 2.00362693e-02 2.07499554e-02 2.12752430e-02 2.15967771e-02
+ 2.17050314e-02 2.15967771e-02 2.12752430e-02 2.07499554e-02
+ 2.00362693e-02 1.91546230e-02 1.81295662e-02 1.69886266e-02
+ 1.57610876e-02 1.44767526e-02 1.31647670e-02 1.18525626e-02
+ 1.05649730e-02 9.32355595e-03 8.14613918e-03 7.04659200e-03
+ 6.03480834e-03 5.11687599e-03 4.29539748e-03 3.56992324e-03
+ 2.93745657e-03 2.39299111e-03 1.93004650e-03 1.54117343e-03
+ 1.21840679e-03 9.53652524e-04 7.39001074e-04 5.66966021e-04
+ 4.30651584e-04 3.23856130e-04 2.41121119e-04 1.77736013e-04
+ 1.29709765e-04 9.37188529e-05 6.70406649e-05 4.74795634e-05
+ 3.32914089e-05 2.31107846e-05 1.58837945e-05 1.08081381e-05
+ 7.28122687e-06]
+[6.61134377e+12 1.19865708e+13 2.15157866e+13 3.82363612e+13
+ 6.72748809e+13 1.17188872e+14 2.02104912e+14 3.45083676e+14
+ 5.83349753e+14 9.76316607e+14 1.61774248e+15 2.65390369e+15
+ 4.31040405e+15 6.93119092e+15 1.10345543e+16 1.73923708e+16
+ 2.71406240e+16 4.19312615e+16 6.41376559e+16 9.71281895e+16
+ 1.45624537e+17 2.16162761e+17 3.17675890e+17 4.62215692e+17
+ 6.65828179e+17 9.49591268e+17 1.34081330e+18 1.87437706e+18
+ 2.59419529e+18 3.55472025e+18 4.82242237e+18 6.47712260e+18
+ 8.61303169e+18 1.13393204e+19 1.47800215e+19 1.90730505e+19
+ 2.43681358e+19 3.08234686e+19 3.86009300e+19 4.78598223e+19
+ 5.87491314e+19 7.13984649e+19 8.59079495e+19 1.02337520e+20
+ 1.20696167e+20 1.40931840e+20 1.62922784e+20 1.86471119e+20
+ 2.11299460e+20 2.37051251e+20 2.63295340e+20 2.89535052e+20
+ 3.15221753e+20 3.39772532e+20 3.62591323e+20 3.83092460e+20
+ 4.00725386e+20 4.14999107e+20 4.25504860e+20 4.31935542e+20
+ 4.34100628e+20 4.31935542e+20 4.25504860e+20 4.14999107e+20
+ 4.00725386e+20 3.83092460e+20 3.62591323e+20 3.39772532e+20
+ 3.15221753e+20 2.89535052e+20 2.63295340e+20 2.37051251e+20
+ 2.11299460e+20 1.86471119e+20 1.62922784e+20 1.40931840e+20
+ 1.20696167e+20 1.02337520e+20 8.59079495e+19 7.13984649e+19
+ 5.87491314e+19 4.78598223e+19 3.86009300e+19 3.08234686e+19
+ 2.43681358e+19 1.90730505e+19 1.47800215e+19 1.13393204e+19
+ 8.61303169e+18 6.47712260e+18 4.82242237e+18 3.55472025e+18
+ 2.59419529e+18 1.87437706e+18 1.34081330e+18 9.49591268e+17
+ 6.65828179e+17 4.62215692e+17 3.17675890e+17 2.16162761e+17
+ 1.45624537e+17]
+rho sn_trans 7 100
+integrated :  2.000013838858494e+22
+PELLET step finished
+IC step
+toric.step() called
+cur_state_file =  s000001.00001
+('Total IC power = ', 20000000.0)
+power =  20000000.0
+ using s000001.00001 as default state.
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ Prepare toric input reading machine.inp
+ ps%ns(1,0)   3.0124254110000002E+020
+ <n_e(m-3)-PS> =   2.0424902034002860E+020
+ <n_e(m-3)-Interpolated> =   2.0551268341738131E+020
+ Thermal ion name, A, Z, dens, temp = 
+ D           2           1   1.0555369478193983E+020   28.025338370000000     
+ Thermal ion name, A, Z, dens, temp = 
+ T           3           1   1.0555369478193983E+020   28.025338370000000     
+ Thermal ion name, A, Z, dens, temp = 
+ W         182          74   4518638116500000.0        28.025338370000000     
+ Thermal ion name, A, Z, dens, temp = 
+ Kr          83          36   60248508220000000.        28.025338370000000     
+ Thermal ion name, A, Z, dens, temp = 
+ He3           3           2   6.0248508220000000E+018   28.025338370000000     
+ Thermal ion name, A, Z, dens, temp = 
+ He4           4           2   3.7791062187789672E+019   28.025338370000000     
+ Fast ion name, A, Z = D_beam           2           1
+ Fast ion name, A, Z = He4_fusn           4           2
+('prepare_eqdsk', '/global/common/software/atom/perlmutter/binaries/geqxpl/default/geqxpl', 'g000001.00001')
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+  
+  G-EQdsk data accepted, maximum rel. GS error:    1.7348837288068658E-002
+  
+  Bphi is counter-clockwise viewed from above (nsnccwb = 1)
+  
+  Jphi is counter-clockwise viewed from above (nsnccwi = 1)
+  
+ equigs_write completion code (0=normal):           0
+('toric processors = ', '24')
+  -- get (restore) plasma state from file -- 
+ process_toric_output: cur_state_file = s000001.00001
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ freq_ic, picrf  alloc? T T
+ RF alloc? T         900
+    number of icrf sources =            1
+    number of species =            8           6
+ process toric output: profile and spec sizes:
+ toric mesh, PS mesh         459         101
+ toric species, PS species counts           8           6
+ powers in percent
+ total:   100.00000000000000     
+ electron total   27.805422336266620        1.2526751100112345     
+ ion totals fundamental   2.8192603651400547E-005   0.0000000000000000        0.0000000000000000        0.0000000000000000        62.456772714956230        4.2694650635579619E-012   0.0000000000000000        0.0000000000000000     
+ ion totals harmonic   3.4079533096103247E-019   8.4851016461579984        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000     
+    number of thermal species (ps%nspec_th) =            6
+    number of icrf sources (ps%nicrf_src) =            1
+ ps%freq_ic =    0.0000000000000000     
+ ps%icrf_src_name = IC00                            
+ ps%power_ic =    20000000.000000000     
+ ICRF Power   20000000.000000000     
+   --storing toric data in current plasma state
+ Total FW Driven Current (A)   209070.23344998079     
+ Total ICRF Power (W)   20000000.000000000     
+ FWCD Effciency (A/W)   1.0453511672499039E-002
+ Total FW Driven Current from each source-> Interpolated (A)   209070.23344998088     
+ Total FW Driven Current from all sources -> Interpolated (A)   209070.23344998088     
+  *ps_update_file_write: normal exit,            6  update elements written.
+ Stored Partial RF Plasma State
+ electron power, integral
+   5811430.4487424251      Watts
+ FW ion power, integral
+   14188569.551257579      Watts
+error but neglected...
+IC step finished
+EQ step
+>>> efit.step() started
+INPUT: PRESSURE found kinetic , mapped value =  kinetic
+INPUT: RELAX_PROFILE not found, use default value: 0
+INPUT: RELAX_METRIC not found, use default value: 0.5
+INPUT: BETAN_TARGET not found, use default value: -1.0
+model_pressure = kinetic
+betan = 2.070921322421854
+INPUT: TOPOLOGY found DN , mapped value =  DN
+INPUT: ERROR not found, use default value: 1.0e-4
+INPUT: MAX_EFIT_ERROR not found, use default value: 0.1
+init_run_step = 0
+niter =  10
+*** generate kfile 0
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+ip, ip cal, ip/(ip cal) = 10.000 10.002 1.000
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+run efit
+efit, subprocess
+elapsed time =  0.368  1.302
+error_efit = 7.07e-05
+*** generate kfile 1
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 9.984 1.002
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.00032628399286955965
+diff_f = 0.001362476096922348
+converged
+Icurt=9.966e+00MA
+EQ step finished
+TR step
+fastran.step() entered
+update_next = disabled
+update_instate =  True
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+model_beam = 0
+dump_vol_profile : rho_nbi pbe 0.0
+dump_vol_profile : rho_nbi pbi 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_fus pfuse 105721117.9565681
+dump_vol_profile : rho_fus pfusi 43902266.815212846
+dump_vol_profile : rho_fus pfusth 0.0
+dump_vol_profile : rho_ecrf peech 0.0
+dump_vol_profile : rho_icrf picrf_totals 5811430.448742425
+dump_vol_profile : rho_lhrf pelh 0.0
+S_name =  ['e                               ' 'D                               '
+ 'T                               ' 'W                               '
+ 'Kr                              ' 'He3                             '
+ 'He4                             ']
+0 e                               
+1 D                               
+processing 1 D                               
+dump_vol_profile : rho_icrf picrf_totals 10.898530388250672
+2 T                               
+processing 2 T                               
+dump_vol_profile : rho_icrf picrf_totals 1696891.8394026982
+3 W                               
+processing 3 W                               
+dump_vol_profile : rho_icrf picrf_totals 7.589299041425808e-36
+4 Kr                              
+processing 4 Kr                              
+dump_vol_profile : rho_icrf picrf_totals 0.0
+5 He3                             
+processing 5 He3                             
+dump_vol_profile : rho_icrf picrf_totals 12491666.81332373
+6 He4                             
+processing 6 He4                             
+dump_vol_profile : rho_icrf picrf_totals 7.609520819508034e-07
+dump_vol_profile : rho_lhrf pilh 0.0
+dump_vol_profile : rho_nbi tqbe 0.0
+dump_vol_profile : rho_nbi tqbi 0.0
+dump_vol_profile : rho_nbi tqbjxb 0.0
+dump_vol_profile : rho_nbi tqbth 0.0
+dump_vol_profile : rho_nbi sbedep 0.0
+dump_vol_profile : rho_nbi sbehalo 0.0
+dump_vol_profile : rho sn_trans 2.000013838858494e+22
+dump_vol_profile : rho_rad prad 23710991.284207743
+dump_vol_profile : rho pohme 0.0
+/global/common/software/atom/perlmutter/binaries/fastran/default/xfastran_ver1.07
+ncpu =  126
+n1d  =  6
+nky  =  21
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+nspec_th = 6
+Icurt=1.000e+01MA
+Icurr_bootstrap=2.370e+00MA
+Icurr_ohmic=0.000e+00MA
+rho_fus pfuse 100 100
+integrated :  72904115.39138038
+rho_fus pfusi 100 100
+integrated :  23277911.281265397
+model_beam = 0
+density_model = 1: impurity = f*ne
+He profile found
+TR step finished
+
+========================================================================
+= fastran driver: iteration number =  1
+
+RAD step
+radiation.step() started
+model_beam = 0
+0 [83512.5274191  83512.88141329 83513.91645598 83515.55150642
+ 83517.65076043 83520.02254807 83522.41779482 83524.52805064
+ 83525.98309334 83526.34811446 83525.12049814 83521.72620627
+ 83515.51578646 83505.76002328 83491.65107484 83472.44252927
+ 83447.52474032 83416.34351552 83378.41336725 83333.33699634
+ 83280.825811   83220.72142574 83153.01808296 83077.95493552
+ 82996.55193916 82910.49729085 82821.98571584 82733.76866921
+ 82649.20817282 82572.38722488 82508.85450962 82488.57824838
+ 82527.40566223 82610.90726398 82724.55080334 82853.55363167
+ 82990.1395343  83146.18550068 83336.42665017 83575.93686583
+ 83877.63763871 84260.03429621 84727.60770262 85269.57237848
+ 85873.34930819 86515.29456152 87160.72494124 87777.86048398
+ 88339.67207235 88814.51829882 89155.09594721 89314.97093831
+ 89257.68401079 88949.47268739 88369.73820344 87521.6395521
+ 86422.89257414 85099.18738972 83574.3249704  81883.57609417
+ 80087.37035064 78239.98916678 76381.52315455 74542.04773974
+ 72743.85419444 71003.47344839 69331.63362377 67735.79894941
+ 66223.09213863 64798.75574401 63466.91686058 62232.67370033
+ 61098.39315919 60061.38550922 59112.4975818  58243.49395372
+ 57446.66691849 56714.53333009 56042.0688319  55425.62632771
+ 54862.77595375 54349.70628884 53885.68428258 53469.56859713
+ 53098.61265144 52769.81798325 52518.89663554 52349.17658034
+ 52205.75390354 52030.4662057  51763.64850156 53888.88788462
+ 54231.32923291 51877.76560312 48372.32090134 47379.15478077
+ 49903.89717894 43203.58767337 26571.70561998 37837.19010683
+  4164.69791119]
+1 [263502.54073762 263471.52061443 263378.45692557 263223.33951323
+ 263006.15078183 262726.86470008 262385.44540555 261981.84541419
+ 261516.00343746 260987.84181194 260397.26354706 259744.1489994
+ 259028.35218432 258249.69673903 257407.97824544 256503.12622741
+ 255535.29117052 254504.75129231 253411.92802708 252257.40847058
+ 251041.96877263 249766.59838331 248432.52505577 247041.31042738
+ 245595.39479743 244097.98431093 242552.88808544 240964.56973713
+ 239338.20216791 237679.7940443  235997.13052391 234383.81893132
+ 232892.35417556 231471.13633859 230069.54295221 228637.95967662
+ 227144.20351694 225609.1931224  224063.74643434 222538.63274847
+ 221062.22476147 219683.45286346 218414.27631247 217225.2141309
+ 216085.58686071 214954.60494353 213773.70709938 212494.34214747
+ 211083.70076905 209504.56831328 207704.50986243 205637.29751676
+ 203280.52219598 200615.33825406 197635.03365219 194355.74816936
+ 190816.66265991 187063.75019026 183130.21266631 179059.82562936
+ 174920.85625204 170773.05171467 166657.33300551 162604.18930661
+ 158636.59068288 154772.07458475 151019.8328249  147386.04856338
+ 143879.6653096  140507.91887486 137277.1098215  134196.74676455
+ 131271.17238469 128496.55277557 125862.84250749 123361.16768968
+ 120981.20500903 118711.41578255 116544.3887154  114474.38196623
+ 112497.15599441 110604.52057965 108795.28877063 107072.60586836
+ 105438.06002593 103893.0768438  102509.3739057  101302.87922423
+ 100188.38475159  99077.5463748   97880.38550147  99773.11858307
+ 100870.17710994 101557.55798524 106119.18766941 123211.121776
+ 141445.46463188 127177.28444132 124171.9824273  303495.98744611
+ 111669.83650457]
+2 [278654.54272268 278621.7840886  278523.50606366 278359.70207852
+ 278130.36051383 277835.4636954  277474.98648921 277048.89449865
+ 276557.14186665 275999.66868766 275376.3980351  274687.23261273
+ 273932.05104086 273110.70379145 272223.01548042 271268.94683203
+ 270248.68166335 269162.53361692 268010.96160557 266794.59221511
+ 265514.24305268 264170.94694662 262765.976901   261300.94162653
+ 259778.33026627 258201.39952546 256574.01074299 254900.68136023
+ 253186.63964965 251383.2926101  249511.28729704 247710.89533235
+ 246038.32259168 244438.64100492 242858.04235511 241243.86803631
+ 239561.72745843 237833.21715048 236090.51120533 234365.68628688
+ 232688.37182036 231110.04703831 229643.26914478 228256.91618078
+ 226918.75700951 225586.53984239 224199.68127468 222708.24511039
+ 221079.02263444 219274.45367748 217241.81318759 214935.01804685
+ 212333.01439998 209418.47876089 206186.15558463 202653.57048438
+ 198862.08102796 194859.65171967 190680.47654617 186369.24402174
+ 181995.05729048 177618.28292601 173279.93835539 169010.49623638
+ 164832.89611749 160764.63313256 156814.59600998 152988.71930126
+ 149295.9691305  145743.59273458 142337.89212004 139088.54578465
+ 135999.90837159 133067.91068041 130282.28114638 127633.92873201
+ 125112.15996131 122704.98260517 120404.66415807 118205.16019671
+ 116101.94658611 114086.37655816 112157.07471009 110317.30803364
+ 108568.77453695 106912.99803932 105423.34198164 104116.23699018
+ 102904.936      101699.66635738 100409.12792539 102083.15388451
+ 102932.73468217 103347.04684186 107620.34683643 124425.64718734
+ 142394.25013693 127895.99520222 124702.08847431 303889.00085572
+ 112035.52398328]
+3 [360439.91026624 360385.87552883 360228.66186813 359975.5921027
+ 359634.00198009 359211.26547444 358710.05308215 358114.00356133
+ 357401.81172694 356551.80769194 355541.67395329 354329.93272348
+ 352901.23924506 351271.44312356 349456.48677016 347473.13744312
+ 345321.43403979 342987.84833687 340469.79235584 337764.74593116
+ 334870.38906412 331810.20618514 328611.43249357 325279.70203148
+ 321824.08525787 318257.07749923 314567.20863472 310751.1292758
+ 306835.98655696 302590.03790284 298123.01197475 293780.6908793
+ 289647.33604529 285660.10585439 281759.62675457 277889.79281293
+ 274019.78116567 270180.30071512 266408.87162062 262741.67695941
+ 259211.27900258 255871.31714012 252732.29827764 249759.37497688
+ 246917.1368557  244160.57051035 241427.70457625 238666.95878917
+ 235842.1288275  232912.56187935 229822.37557666 226521.67844271
+ 222987.46081233 219201.47403521 215156.95462942 210869.46245283
+ 206379.35745978 201733.33294174 196962.77864887 192109.43724209
+ 187239.39281702 182410.01900758 177658.86308558 173012.85835947
+ 168491.68395419 164109.84185961 159873.10454622 155784.83580018
+ 151852.1090248  148080.39705089 144474.3433008  141042.38419263
+ 137787.53907742 134704.15213878 131780.52181521 129006.26901783
+ 126369.39849948 123856.70581273 121459.49433858 119170.86649907
+ 116985.54366952 114894.21694072 112894.93514417 110990.45492285
+ 109182.02167088 107470.75814117 105929.30617361 104573.77103588
+ 103317.56283591 102070.9841051  100742.74040268 102313.75267484
+ 103074.43251505 103420.43165505 107650.17532325 124434.31253178
+ 142395.83207105 127896.14307407 124702.09314858 303889.00087155
+ 112035.52398328]
+prad for Haley: [-0.36043991 -0.36038588 -0.36022866 -0.35997559 -0.359634   -0.35921127
+ -0.35871005 -0.358114   -0.35740181 -0.35655181 -0.35554167 -0.35432993
+ -0.35290124 -0.35127144 -0.34945649 -0.34747314 -0.34532143 -0.34298785
+ -0.34046979 -0.33776475 -0.33487039 -0.33181021 -0.32861143 -0.3252797
+ -0.32182409 -0.31825708 -0.31456721 -0.31075113 -0.30683599 -0.30259004
+ -0.29812301 -0.29378069 -0.28964734 -0.28566011 -0.28175963 -0.27788979
+ -0.27401978 -0.2701803  -0.26640887 -0.26274168 -0.25921128 -0.25587132
+ -0.2527323  -0.24975937 -0.24691714 -0.24416057 -0.2414277  -0.23866696
+ -0.23584213 -0.23291256 -0.22982238 -0.22652168 -0.22298746 -0.21920147
+ -0.21515695 -0.21086946 -0.20637936 -0.20173333 -0.19696278 -0.19210944
+ -0.18723939 -0.18241002 -0.17765886 -0.17301286 -0.16849168 -0.16410984
+ -0.1598731  -0.15578484 -0.15185211 -0.1480804  -0.14447434 -0.14104238
+ -0.13778754 -0.13470415 -0.13178052 -0.12900627 -0.1263694  -0.12385671
+ -0.12145949 -0.11917087 -0.11698554 -0.11489422 -0.11289494 -0.11099045
+ -0.10918202 -0.10747076 -0.10592931 -0.10457377 -0.10331756 -0.10207098
+ -0.10074274 -0.10231375 -0.10307443 -0.10342043 -0.10765018 -0.12443431
+ -0.14239583 -0.12789614 -0.12470209 -0.303889   -0.11203552]
+rho_rad prad 100 100
+integrated :  27365946.243210603
+RAD step finished
+PELLET step
+pellet_model.init() started
+start dakota update
+INPELLET SN_TOTAL 0 updated
+npellet = 1
+sn_peak = [-1]
+xmid = [0.6]
+xwid = [0.1]
+[3.31166322e-10 6.00414789e-10 1.07773913e-09 1.91528312e-09
+ 3.36984063e-09 5.87006351e-09 1.01235607e-08 1.72854560e-08
+ 2.92203520e-08 4.89043061e-08 8.10337272e-08 1.32935687e-07
+ 2.15910820e-07 3.47187664e-07 5.52727688e-07 8.71194669e-07
+ 1.35949074e-06 2.10036297e-06 3.21269508e-06 4.86521143e-06
+ 7.29442366e-06 1.08277272e-05 1.59125829e-05 2.31526715e-05
+ 3.33517476e-05 4.75656173e-05 6.71621721e-05 9.38887127e-05
+ 1.29944856e-04 1.78058148e-04 2.41558136e-04 3.24443100e-04
+ 4.31432114e-04 5.67993613e-04 7.40340469e-04 9.55380962e-04
+ 1.22061508e-03 1.54396672e-03 1.93354459e-03 2.39732827e-03
+ 2.94278054e-03 3.57639352e-03 4.30318263e-03 5.12615002e-03
+ 6.04574606e-03 7.05936352e-03 8.16090357e-03 9.34045433e-03
+ 1.05841214e-02 1.18740446e-02 1.31886274e-02 1.45029909e-02
+ 1.57896537e-02 1.70194174e-02 1.81624249e-02 1.91893396e-02
+ 2.00725838e-02 2.07875634e-02 2.13138031e-02 2.16359200e-02
+ 2.17443705e-02 2.16359200e-02 2.13138031e-02 2.07875634e-02
+ 2.00725838e-02 1.91893396e-02 1.81624249e-02 1.70194174e-02
+ 1.57896537e-02 1.45029909e-02 1.31886274e-02 1.18740446e-02
+ 1.05841214e-02 9.34045433e-03 8.16090357e-03 7.05936352e-03
+ 6.04574606e-03 5.12615002e-03 4.30318263e-03 3.57639352e-03
+ 2.94278054e-03 2.39732827e-03 1.93354459e-03 1.54396672e-03
+ 1.22061508e-03 9.55380962e-04 7.40340469e-04 5.67993613e-04
+ 4.31432114e-04 3.24443100e-04 2.41558136e-04 1.78058148e-04
+ 1.29944856e-04 9.38887127e-05 6.71621721e-05 4.75656173e-05
+ 3.33517476e-05 2.31526715e-05 1.59125829e-05 1.08277272e-05
+ 7.29442366e-06]
+[6.62332643e+12 1.20082958e+13 2.15547827e+13 3.83056623e+13
+ 6.73968126e+13 1.17401270e+14 2.02471215e+14 3.45709119e+14
+ 5.84407040e+14 9.78086123e+14 1.62067454e+15 2.65871373e+15
+ 4.31821640e+15 6.94375328e+15 1.10545538e+16 1.74238934e+16
+ 2.71898148e+16 4.20072594e+16 6.42539016e+16 9.73042286e+16
+ 1.45888473e+17 2.16554543e+17 3.18251658e+17 4.63053430e+17
+ 6.67034953e+17 9.51312345e+17 1.34324344e+18 1.87777425e+18
+ 2.59889711e+18 3.56116297e+18 4.83116272e+18 6.48886200e+18
+ 8.62864229e+18 1.13598723e+19 1.48068094e+19 1.91076192e+19
+ 2.44123016e+19 3.08793343e+19 3.86708918e+19 4.79465653e+19
+ 5.88556107e+19 7.15278703e+19 8.60636525e+19 1.02523000e+20
+ 1.20914921e+20 1.41187270e+20 1.63218071e+20 1.86809087e+20
+ 2.11682428e+20 2.37480893e+20 2.63772547e+20 2.90059817e+20
+ 3.15793073e+20 3.40388349e+20 3.63248498e+20 3.83786792e+20
+ 4.01451676e+20 4.15751268e+20 4.26276062e+20 4.32718399e+20
+ 4.34887409e+20 4.32718399e+20 4.26276062e+20 4.15751268e+20
+ 4.01451676e+20 3.83786792e+20 3.63248498e+20 3.40388349e+20
+ 3.15793073e+20 2.90059817e+20 2.63772547e+20 2.37480893e+20
+ 2.11682428e+20 1.86809087e+20 1.63218071e+20 1.41187270e+20
+ 1.20914921e+20 1.02523000e+20 8.60636525e+19 7.15278703e+19
+ 5.88556107e+19 4.79465653e+19 3.86708918e+19 3.08793343e+19
+ 2.44123016e+19 1.91076192e+19 1.48068094e+19 1.13598723e+19
+ 8.62864229e+18 6.48886200e+18 4.83116272e+18 3.56116297e+18
+ 2.59889711e+18 1.87777425e+18 1.34324344e+18 9.51312345e+17
+ 6.67034953e+17 4.63053430e+17 3.18251658e+17 2.16554543e+17
+ 1.45888473e+17]
+rho sn_trans 7 100
+integrated :  1.999987293193259e+22
+PELLET step finished
+IC step
+toric.step() called
+cur_state_file =  s000001.00001
+('Total IC power = ', 20000000.0)
+power =  20000000.0
+ using s000001.00001 as default state.
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ Prepare toric input reading machine.inp
+ ps%ns(1,0)   3.2572869245220743E+020
+ <n_e(m-3)-PS> =   2.1948273273845832E+020
+ <n_e(m-3)-Interpolated> =   2.2083085059370670E+020
+ Thermal ion name, A, Z, dens, temp = 
+ D           2           1   1.1983802321957146E+020   21.319133956796822     
+ Thermal ion name, A, Z, dens, temp = 
+ T           3           1   1.1983802321957146E+020   21.319133956796822     
+ Thermal ion name, A, Z, dens, temp = 
+ W         182          74   4885930386783112.0        21.319133956796822     
+ Thermal ion name, A, Z, dens, temp = 
+ Kr          83          36   65145738490441496.        21.319133956796822     
+ Thermal ion name, A, Z, dens, temp = 
+ He3           3           2   6.5145738490441482E+018   21.319133956796822     
+ Thermal ion name, A, Z, dens, temp = 
+ He4           4           2   3.5158346440349188E+019   21.319133956796822     
+ Fast ion name, A, Z = D_beam           2           1
+ Fast ion name, A, Z = He4_fusn           4           2
+('prepare_eqdsk', '/global/common/software/atom/perlmutter/binaries/geqxpl/default/geqxpl', 'g000001.00001')
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+  
+  G-EQdsk data accepted, maximum rel. GS error:    1.2842294983869219E-002
+  
+  Bphi is counter-clockwise viewed from above (nsnccwb = 1)
+  
+  Jphi is counter-clockwise viewed from above (nsnccwi = 1)
+  
+ equigs_write completion code (0=normal):           0
+('toric processors = ', '24')
+  -- get (restore) plasma state from file -- 
+ process_toric_output: cur_state_file = s000001.00001
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ freq_ic, picrf  alloc? T T
+ RF alloc? T         900
+    number of icrf sources =            1
+    number of species =            8           6
+ process toric output: profile and spec sizes:
+ toric mesh, PS mesh         459         101
+ toric species, PS species counts           8           6
+ powers in percent
+ total:   100.00000000000000     
+ electron total   17.753277471688907        1.7235314247915368     
+ ion totals fundamental   3.7602566775630189E-005   0.0000000000000000        0.0000000000000000        0.0000000000000000        72.028429585158619        1.7405792718789943E-011   0.0000000000000000        0.0000000000000000     
+ ion totals harmonic   0.0000000000000000        8.4947239157767527        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000     
+    number of thermal species (ps%nspec_th) =            6
+    number of icrf sources (ps%nicrf_src) =            1
+ ps%freq_ic =    0.0000000000000000     
+ ps%icrf_src_name = IC00                            
+ ps%power_ic =    20000000.000000000     
+ ICRF Power   20000000.000000000     
+   --storing toric data in current plasma state
+ Total FW Driven Current (A)   89509.987929740499     
+ Total ICRF Power (W)   20000000.000000000     
+ FWCD Effciency (A/W)   4.4754993964870246E-003
+ Total FW Driven Current from each source-> Interpolated (A)   89509.987929740673     
+ Total FW Driven Current from all sources -> Interpolated (A)   89509.987929740673     
+  *ps_update_file_write: normal exit,            5  update elements written.
+ Stored Partial RF Plasma State
+ electron power, integral
+   3895422.5282452563      Watts
+ FW ion power, integral
+   16104577.471754745      Watts
+('merged TORIC plasma state data ', '/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/rf_ic_toric_37/RF_IC_s000001.00001')
+IC step finished
+EQ step
+>>> efit.step() started
+INPUT: PRESSURE found kinetic , mapped value =  kinetic
+INPUT: RELAX_PROFILE not found, use default value: 0
+INPUT: RELAX_METRIC not found, use default value: 0.5
+INPUT: BETAN_TARGET not found, use default value: -1.0
+model_pressure = kinetic
+betan = 1.54361474689956
+INPUT: TOPOLOGY found DN , mapped value =  DN
+INPUT: ERROR not found, use default value: 1.0e-4
+INPUT: MAX_EFIT_ERROR not found, use default value: 0.1
+init_run_step = 0
+niter =  10
+*** generate kfile 0
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+ip, ip cal, ip/(ip cal) = 10.000 10.003 1.000
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+run efit
+efit, subprocess
+elapsed time =  0.361  1.241
+error_efit = 9.217e-05
+*** generate kfile 1
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 9.898 1.010
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.002327643833351267
+diff_f = 0.0051796492176045626
+converged
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+Icurt=9.794e+00MA
+EQ step finished
+TR step
+fastran.step() entered
+update_next = disabled
+update_instate =  True
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+model_beam = 0
+dump_vol_profile : rho_nbi pbe 0.0
+dump_vol_profile : rho_nbi pbi 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_fus pfuse 72904115.39138038
+dump_vol_profile : rho_fus pfusi 23277911.281265397
+dump_vol_profile : rho_fus pfusth 0.0
+dump_vol_profile : rho_ecrf peech 0.0
+dump_vol_profile : rho_icrf picrf_totals 3895422.5282452563
+dump_vol_profile : rho_lhrf pelh 0.0
+S_name =  ['e                               ' 'D                               '
+ 'T                               ' 'W                               '
+ 'Kr                              ' 'He3                             '
+ 'He4                             ']
+0 e                               
+1 D                               
+processing 1 D                               
+dump_vol_profile : rho_icrf picrf_totals 13.329851418171142
+2 T                               
+processing 2 T                               
+dump_vol_profile : rho_icrf picrf_totals 1698849.7785144781
+3 W                               
+processing 3 W                               
+dump_vol_profile : rho_icrf picrf_totals 1.0380150963647081e-35
+4 Kr                              
+processing 4 Kr                              
+dump_vol_profile : rho_icrf picrf_totals 0.0
+5 He3                             
+processing 5 He3                             
+dump_vol_profile : rho_icrf picrf_totals 14405714.363385549
+6 He4                             
+processing 6 He4                             
+dump_vol_profile : rho_icrf picrf_totals 3.297843459867339e-06
+dump_vol_profile : rho_lhrf pilh 0.0
+dump_vol_profile : rho_nbi tqbe 0.0
+dump_vol_profile : rho_nbi tqbi 0.0
+dump_vol_profile : rho_nbi tqbjxb 0.0
+dump_vol_profile : rho_nbi tqbth 0.0
+dump_vol_profile : rho_nbi sbedep 0.0
+dump_vol_profile : rho_nbi sbehalo 0.0
+dump_vol_profile : rho sn_trans 1.999987293193259e+22
+dump_vol_profile : rho_rad prad 27365946.243210603
+dump_vol_profile : rho pohme 0.0
+/global/common/software/atom/perlmutter/binaries/fastran/default/xfastran_ver1.07
+ncpu =  126
+n1d  =  6
+nky  =  21
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+nspec_th = 6
+Icurt=1.000e+01MA
+Icurr_bootstrap=2.271e+00MA
+Icurr_ohmic=0.000e+00MA
+rho_fus pfuse 100 100
+integrated :  67905559.48928389
+rho_fus pfusi 100 100
+integrated :  20984787.183696035
+model_beam = 0
+density_model = 1: impurity = f*ne
+He profile found
+TR step finished
+
+========================================================================
+= fastran driver: iteration number =  2
+
+RAD step
+radiation.step() started
+model_beam = 0
+0 [84443.62412933 84442.73770005 84440.04794018 84435.46321389
+ 84428.83006347 84419.93211569 84408.48855746 84394.1521881
+ 84376.50705753 84355.06805571 84329.3232493  84298.76082531
+ 84262.86013539 84221.10413285 84172.99383783 84118.06400383
+ 84055.89995243 83986.15553655 83908.572185   83822.99897657
+ 83729.43136061 83628.34856799 83520.80404953 83408.26056425
+ 83292.62982121 83176.32146252 83062.29426643 82954.2111867
+ 82857.11661328 82777.25297644 82721.91631584 82719.15582851
+ 82784.64205586 82907.91581238 83078.34876768 83284.9870877
+ 83525.68898853 83814.11421679 84160.34719764 84572.21601205
+ 85057.61010385 85629.44322641 86287.02376844 87008.18951166
+ 87763.81560004 88523.17643265 89249.9665365  89907.41543433
+ 90448.36313297 90819.49655163 90967.07079686 90846.72088383
+ 90436.1262361  89735.24666615 88752.86569147 87503.71374965
+ 86014.09291895 84330.70795424 82522.75389257 80651.48416623
+ 78765.61214567 76901.11458058 75080.94137922 73320.68598403
+ 71631.26736842 70019.46687915 68487.61965812 67035.33292821
+ 65662.55169753 64369.04159809 63154.95710514 62018.05226096
+ 60949.68047251 59942.26213353 58990.20744052 58089.65714262
+ 57237.98738048 56430.93866998 55664.45998543 54935.79807078
+ 54243.31802959 53574.70500971 52931.30568738 52332.00832641
+ 51795.91554941 51341.95724355 51125.01634461 51200.46903876
+ 51431.01571531 51669.7740915  51763.64850156 53888.88788462
+ 54231.32923291 51877.76560312 48372.32090134 47379.15478077
+ 49903.89717894 43203.58767337 26571.70561998 37837.19010683
+  4164.69791119]
+1 [262944.05270747 262909.92081194 262807.52276884 262636.85130166
+ 262397.89359347 262090.6302548  261715.03388295 261271.06721705
+ 260758.68089539 260177.81352893 259528.44097653 258810.6078424
+ 258024.41765295 257170.04759686 256247.76550947 255257.94812002
+ 254201.10049249 253077.87658277 251889.10082653 250635.79066655
+ 249319.19783324 247941.15209708 246504.15439045 245011.21091663
+ 243465.87427041 241872.29366773 240235.26702923 238560.42583211
+ 236855.08923002 235128.0002617  233389.11255905 231724.85948656
+ 230187.19713724 228736.20198981 227332.89365827 225938.84006863
+ 224536.83519074 223150.97787804 221802.72784671 220511.15004667
+ 219295.04980203 218189.03793687 217193.5657936  216267.13102395
+ 215362.03890774 214429.48202207 213405.27540778 212232.3074552
+ 210857.4113835  209221.48398697 207265.07202964 204949.39018072
+ 202273.4395175  199254.38181791 195916.63532788 192288.83159037
+ 188416.68742134 184363.76385143 180207.46368238 176016.33397476
+ 171845.55717202 167735.62426666 163710.07400903 159784.91986709
+ 155972.02365999 152279.58054987 148709.62622509 145260.69123089
+ 141933.59878188 138729.34661247 135649.65318251 132693.76281225
+ 129853.42066215 127121.32568695 124492.32912949 121963.16335553
+ 119533.09975269 117196.09647768 114943.60109496 112768.76161827
+ 110666.22573345 108606.15835412 106586.55301835 104643.87125782
+ 102814.53445924 101134.64977819  99883.78261651  99167.81615428
+  98756.69194707  98410.367311    97880.38550147  99773.11858307
+ 100870.17710994 101557.55798524 106119.18766941 123211.121776
+ 141445.46463188 127177.28444132 124171.9824273  303495.98744611
+ 111669.83650457]
+2 [278070.39900211 278034.37792528 277926.31375366 277746.20345519
+ 277494.04128112 277169.81772507 276773.51807001 276305.12052753
+ 275764.59397586 275151.89801072 274467.03219441 273710.06752394
+ 272881.13657504 271980.4482064  271008.30450488 269965.11899057
+ 268851.43601236 267667.95125696 266415.53328569 265095.24600793
+ 263708.38990516 262256.84572429 260743.16753779 259170.4167888
+ 257542.20334536 255862.73566166 254136.87279107 252301.14459186
+ 250409.88239997 248492.76511137 246559.99103658 244703.6466667
+ 242979.35647146 241344.55801966 239757.75189999 238178.10563905
+ 236587.02325398 235009.38372346 233467.56659598 231981.52365407
+ 230570.91336629 229272.16835392 228085.8188375  226968.64341992
+ 225871.31801349 224743.49580348 223518.60765935 222137.84490226
+ 220547.64420689 218688.56597602 216500.88267355 213946.51358257
+ 211026.52920773 207759.85301069 204172.58078957 200294.93169402
+ 196174.75628408 191877.39021281 187481.1548311  183055.43749693
+ 178656.18541474 174324.44918834 170083.82344919 165950.26558988
+ 161935.56946787 158047.85288036 154288.90226583 150656.97054975
+ 147152.75488715 143777.12711083 140531.68075689 137415.55154096
+ 134420.37012135 131538.7046519  128765.27814855 126096.69746583
+ 123532.25830453 121065.66024567 118687.82836055 116391.42058979
+ 114170.62560398 111994.20975581 109859.60351277 107804.04404607
+ 105864.67318387 104078.26338692 102730.23434058 101928.66186251
+ 101438.87438633 101016.5227159  100409.12792539 102083.15388451
+ 102932.73468217 103347.04684186 107620.34683643 124425.64718734
+ 142394.25013693 127895.99520222 124702.08847431 303889.00085572
+ 112035.52398328]
+3 [357866.48462553 357809.35902505 357642.7653244  357373.8693353
+ 357009.85300797 356557.93729208 356020.63183126 355381.3904427
+ 354618.72831334 353710.81149088 352635.22360985 351349.09289362
+ 349834.31112969 348104.56265128 346173.47651426 344055.17772421
+ 341733.54740622 339191.41381109 336443.13642945 333505.13705891
+ 330396.55491427 327145.78581629 323768.65158678 320269.94061706
+ 316657.16927582 312940.69152819 309110.47306558 304833.54377369
+ 300387.62086214 295907.66025347 291425.78159787 287081.66441703
+ 282960.27862969 279013.83624495 275197.38528499 271468.17013988
+ 267809.73768122 264252.36352107 260821.56696993 257539.4006853
+ 254426.64697175 251521.14160825 248819.80475081 246272.97101208
+ 243825.63358265 241422.41637429 238991.12251992 236468.65567842
+ 233798.86730308 230919.74661715 227769.02426311 224307.53617486
+ 220537.30771459 216477.17191919 212152.40026237 207591.79141386
+ 202842.08715534 197966.84419088 193041.48114328 188132.39630671
+ 183292.52223618 178559.93716688 173954.85318892 169489.83381748
+ 165173.56674507 161011.33583976 157002.10018296 153141.67700816
+ 149428.83911163 145862.69559303 142443.22788004 139168.20184666
+ 136027.9996407  133013.95200454 130119.65240773 127340.67750845
+ 124675.48040999 122116.79654348 119654.52186609 117280.4215246
+ 114987.91077781 112744.72388634 110547.64823268 108433.79803941
+ 106440.17638625 104603.40365434 103209.61875566 102366.92933588
+ 101839.64647523 101382.61625113 100742.74040268 102313.75267484
+ 103074.43251505 103420.43165505 107650.17532325 124434.31253178
+ 142395.83207105 127896.14307407 124702.09314858 303889.00087155
+ 112035.52398328]
+prad for Haley: [-0.35786648 -0.35780936 -0.35764277 -0.35737387 -0.35700985 -0.35655794
+ -0.35602063 -0.35538139 -0.35461873 -0.35371081 -0.35263522 -0.35134909
+ -0.34983431 -0.34810456 -0.34617348 -0.34405518 -0.34173355 -0.33919141
+ -0.33644314 -0.33350514 -0.33039655 -0.32714579 -0.32376865 -0.32026994
+ -0.31665717 -0.31294069 -0.30911047 -0.30483354 -0.30038762 -0.29590766
+ -0.29142578 -0.28708166 -0.28296028 -0.27901384 -0.27519739 -0.27146817
+ -0.26780974 -0.26425236 -0.26082157 -0.2575394  -0.25442665 -0.25152114
+ -0.2488198  -0.24627297 -0.24382563 -0.24142242 -0.23899112 -0.23646866
+ -0.23379887 -0.23091975 -0.22776902 -0.22430754 -0.22053731 -0.21647717
+ -0.2121524  -0.20759179 -0.20284209 -0.19796684 -0.19304148 -0.1881324
+ -0.18329252 -0.17855994 -0.17395485 -0.16948983 -0.16517357 -0.16101134
+ -0.1570021  -0.15314168 -0.14942884 -0.1458627  -0.14244323 -0.1391682
+ -0.136028   -0.13301395 -0.13011965 -0.12734068 -0.12467548 -0.1221168
+ -0.11965452 -0.11728042 -0.11498791 -0.11274472 -0.11054765 -0.1084338
+ -0.10644018 -0.1046034  -0.10320962 -0.10236693 -0.10183965 -0.10138262
+ -0.10074274 -0.10231375 -0.10307443 -0.10342043 -0.10765018 -0.12443431
+ -0.14239583 -0.12789614 -0.12470209 -0.303889   -0.11203552]
+rho_rad prad 100 100
+integrated :  26620770.928179853
+RAD step finished
+PELLET step
+pellet_model.init() started
+start dakota update
+INPELLET SN_TOTAL 0 updated
+npellet = 1
+sn_peak = [-1]
+xmid = [0.6]
+xwid = [0.1]
+[3.36213565e-10 6.09565597e-10 1.09416475e-09 1.94447358e-09
+ 3.42119973e-09 5.95952803e-09 1.02778520e-08 1.75489003e-08
+ 2.96656938e-08 4.96496474e-08 8.22687468e-08 1.34961734e-07
+ 2.19201476e-07 3.52479085e-07 5.61151705e-07 8.84472382e-07
+ 1.38021048e-06 2.13237421e-06 3.26165916e-06 4.93936119e-06
+ 7.40559658e-06 1.09927505e-05 1.61551036e-05 2.35055370e-05
+ 3.38600553e-05 4.82905558e-05 6.81857780e-05 9.53196528e-05
+ 1.31925321e-04 1.80771899e-04 2.45239678e-04 3.29387876e-04
+ 4.38007489e-04 5.76650296e-04 7.51623858e-04 9.69941742e-04
+ 1.23921824e-03 1.56749802e-03 1.96301338e-03 2.43386549e-03
+ 2.98763089e-03 3.63090065e-03 4.36876662e-03 5.20427670e-03
+ 6.13788813e-03 7.16695394e-03 8.28528235e-03 9.48281042e-03
+ 1.07454320e-02 1.20550147e-02 1.33896327e-02 1.47240282e-02
+ 1.60303008e-02 1.72788072e-02 1.84392350e-02 1.94818007e-02
+ 2.03785063e-02 2.11043827e-02 2.16386427e-02 2.19656689e-02
+ 2.20757723e-02 2.19656689e-02 2.16386427e-02 2.11043827e-02
+ 2.03785063e-02 1.94818007e-02 1.84392350e-02 1.72788072e-02
+ 1.60303008e-02 1.47240282e-02 1.33896327e-02 1.20550147e-02
+ 1.07454320e-02 9.48281042e-03 8.28528235e-03 7.16695394e-03
+ 6.13788813e-03 5.20427670e-03 4.36876662e-03 3.63090065e-03
+ 2.98763089e-03 2.43386549e-03 1.96301338e-03 1.56749802e-03
+ 1.23921824e-03 9.69941742e-04 7.51623858e-04 5.76650296e-04
+ 4.38007489e-04 3.29387876e-04 2.45239678e-04 1.80771899e-04
+ 1.31925321e-04 9.53196528e-05 6.81857780e-05 4.82905558e-05
+ 3.38600553e-05 2.35055370e-05 1.61551036e-05 1.09927505e-05
+ 7.40559658e-06]
+[6.72427130e+12 1.21913119e+13 2.18832950e+13 3.88894716e+13
+ 6.84239946e+13 1.19190561e+14 2.05557040e+14 3.50978007e+14
+ 5.93313877e+14 9.92992948e+14 1.64537494e+15 2.69923469e+15
+ 4.38402952e+15 7.04958171e+15 1.12230341e+16 1.76894476e+16
+ 2.76042096e+16 4.26474841e+16 6.52331831e+16 9.87872238e+16
+ 1.48111932e+17 2.19855010e+17 3.23102071e+17 4.70110740e+17
+ 6.77201106e+17 9.65811116e+17 1.36371556e+18 1.90639306e+18
+ 2.63850641e+18 3.61543798e+18 4.90479356e+18 6.58775751e+18
+ 8.76014979e+18 1.15330059e+19 1.50324772e+19 1.93988348e+19
+ 2.47843648e+19 3.13499604e+19 3.92602676e+19 4.86773098e+19
+ 5.97526179e+19 7.26180130e+19 8.73753323e+19 1.04085534e+20
+ 1.22757763e+20 1.43339079e+20 1.65705647e+20 1.89656208e+20
+ 2.14908639e+20 2.41100294e+20 2.67792655e+20 2.94480564e+20
+ 3.20606016e+20 3.45576143e+20 3.68784700e+20 3.89636013e+20
+ 4.07570125e+20 4.22087654e+20 4.32772854e+20 4.39313378e+20
+ 4.41515446e+20 4.39313378e+20 4.32772854e+20 4.22087654e+20
+ 4.07570125e+20 3.89636013e+20 3.68784700e+20 3.45576143e+20
+ 3.20606016e+20 2.94480564e+20 2.67792655e+20 2.41100294e+20
+ 2.14908639e+20 1.89656208e+20 1.65705647e+20 1.43339079e+20
+ 1.22757763e+20 1.04085534e+20 8.73753323e+19 7.26180130e+19
+ 5.97526179e+19 4.86773098e+19 3.92602676e+19 3.13499604e+19
+ 2.47843648e+19 1.93988348e+19 1.50324772e+19 1.15330059e+19
+ 8.76014979e+18 6.58775751e+18 4.90479356e+18 3.61543798e+18
+ 2.63850641e+18 1.90639306e+18 1.36371556e+18 9.65811116e+17
+ 6.77201106e+17 4.70110740e+17 3.23102071e+17 2.19855010e+17
+ 1.48111932e+17]
+rho sn_trans 7 100
+integrated :  1.99997858686856e+22
+PELLET step finished
+IC step
+toric.step() called
+cur_state_file =  s000001.00001
+('Total IC power = ', 20000000.0)
+power =  20000000.0
+ using s000001.00001 as default state.
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ Prepare toric input reading machine.inp
+ ps%ns(1,0)   3.2545110110308519E+020
+ <n_e(m-3)-PS> =   2.1721635256821688E+020
+ <n_e(m-3)-Interpolated> =   2.1854334727609745E+020
+ Thermal ion name, A, Z, dens, temp = 
+ D           2           1   1.2053199838949002E+020   20.911014902341829     
+ Thermal ion name, A, Z, dens, temp = 
+ T           3           1   1.2053199838949002E+020   20.911014902341829     
+ Thermal ion name, A, Z, dens, temp = 
+ W         182          74   4881766516546278.0        20.911014902341829     
+ Thermal ion name, A, Z, dens, temp = 
+ Kr          83          36   65090220220617048.        20.911014902341829     
+ Thermal ion name, A, Z, dens, temp = 
+ He3           3           2   6.5090220220617042E+018   20.911014902341829     
+ Thermal ion name, A, Z, dens, temp = 
+ He4           4           2   3.4332280814907556E+019   20.911014902341829     
+ Fast ion name, A, Z = D_beam           2           1
+ Fast ion name, A, Z = He4_fusn           4           2
+('prepare_eqdsk', '/global/common/software/atom/perlmutter/binaries/geqxpl/default/geqxpl', 'g000001.00001')
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+  
+  G-EQdsk data accepted, maximum rel. GS error:    3.7980552230404301E-002
+  
+  Bphi is counter-clockwise viewed from above (nsnccwb = 1)
+  
+  Jphi is counter-clockwise viewed from above (nsnccwi = 1)
+  
+ equigs_write completion code (0=normal):           0
+('toric processors = ', '24')
+  -- get (restore) plasma state from file -- 
+ process_toric_output: cur_state_file = s000001.00001
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ freq_ic, picrf  alloc? T T
+ RF alloc? T         900
+    number of icrf sources =            1
+    number of species =            8           6
+ process toric output: profile and spec sizes:
+ toric mesh, PS mesh         459         101
+ toric species, PS species counts           8           6
+ powers in percent
+ total:   100.00000000000000     
+ electron total   12.883122067197187        3.5787091903806023     
+ ion totals fundamental   5.0095581236717401E-005   0.0000000000000000        0.0000000000000000        0.0000000000000000        74.164414520560655        4.5436181891691711E-011   0.0000000000000000        0.0000000000000000     
+ ion totals harmonic   0.0000000000000000        9.3737041262348892        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000     
+    number of thermal species (ps%nspec_th) =            6
+    number of icrf sources (ps%nicrf_src) =            1
+ ps%freq_ic =    0.0000000000000000     
+ ps%icrf_src_name = IC00                            
+ ps%power_ic =    20000000.000000000     
+ ICRF Power   20000000.000000000     
+   --storing toric data in current plasma state
+ Total FW Driven Current (A)   63737.747438135913     
+ Total ICRF Power (W)   20000000.000000000     
+ FWCD Effciency (A/W)   3.1868873719067955E-003
+ Total FW Driven Current from each source-> Interpolated (A)   63737.747438135957     
+ Total FW Driven Current from all sources -> Interpolated (A)   63737.747438135957     
+  *ps_update_file_write: normal exit,            5  update elements written.
+ Stored Partial RF Plasma State
+ electron power, integral
+   3291665.9110097759      Watts
+ FW ion power, integral
+   16708334.088990215      Watts
+('merged TORIC plasma state data ', '/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/rf_ic_toric_37/RF_IC_s000001.00001')
+IC step finished
+EQ step
+>>> efit.step() started
+INPUT: PRESSURE found kinetic , mapped value =  kinetic
+INPUT: RELAX_PROFILE not found, use default value: 0
+INPUT: RELAX_METRIC not found, use default value: 0.5
+INPUT: BETAN_TARGET not found, use default value: -1.0
+model_pressure = kinetic
+betan = 1.4788368327071026
+INPUT: TOPOLOGY found DN , mapped value =  DN
+INPUT: ERROR not found, use default value: 1.0e-4
+INPUT: MAX_EFIT_ERROR not found, use default value: 0.1
+init_run_step = 0
+niter =  10
+*** generate kfile 0
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+ip, ip cal, ip/(ip cal) = 10.000 10.003 1.000
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+run efit
+efit, subprocess
+elapsed time =  0.347  1.321
+error_efit = 7.078e-05
+*** generate kfile 1
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 9.988 1.001
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.0013081325153200438
+diff_f = 0.0033084681097173547
+converged
+Icurt=9.974e+00MA
+EQ step finished
+TR step
+fastran.step() entered
+update_next = disabled
+update_instate =  True
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+model_beam = 0
+dump_vol_profile : rho_nbi pbe 0.0
+dump_vol_profile : rho_nbi pbi 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_fus pfuse 67905559.48928389
+dump_vol_profile : rho_fus pfusi 20984787.183696035
+dump_vol_profile : rho_fus pfusth 0.0
+dump_vol_profile : rho_ecrf peech 0.0
+dump_vol_profile : rho_icrf picrf_totals 3291665.911009776
+dump_vol_profile : rho_lhrf pelh 0.0
+S_name =  ['e                               ' 'D                               '
+ 'T                               ' 'W                               '
+ 'Kr                              ' 'He3                             '
+ 'He4                             ']
+0 e                               
+1 D                               
+processing 1 D                               
+dump_vol_profile : rho_icrf picrf_totals 17.433322434468643
+2 T                               
+processing 2 T                               
+dump_vol_profile : rho_icrf picrf_totals 1874415.3193421187
+3 W                               
+processing 3 W                               
+dump_vol_profile : rho_icrf picrf_totals 3.1719133513013257e-37
+4 Kr                              
+processing 4 Kr                              
+dump_vol_profile : rho_icrf picrf_totals 0.0
+5 He3                             
+processing 5 He3                             
+dump_vol_profile : rho_icrf picrf_totals 14833901.33631724
+6 He4                             
+processing 6 He4                             
+dump_vol_profile : rho_icrf picrf_totals 8.428559858671407e-06
+dump_vol_profile : rho_lhrf pilh 0.0
+dump_vol_profile : rho_nbi tqbe 0.0
+dump_vol_profile : rho_nbi tqbi 0.0
+dump_vol_profile : rho_nbi tqbjxb 0.0
+dump_vol_profile : rho_nbi tqbth 0.0
+dump_vol_profile : rho_nbi sbedep 0.0
+dump_vol_profile : rho_nbi sbehalo 0.0
+dump_vol_profile : rho sn_trans 1.99997858686856e+22
+dump_vol_profile : rho_rad prad 26620770.928179853
+dump_vol_profile : rho pohme 0.0
+/global/common/software/atom/perlmutter/binaries/fastran/default/xfastran_ver1.07
+ncpu =  126
+n1d  =  6
+nky  =  21
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+nspec_th = 6
+Icurt=1.000e+01MA
+Icurr_bootstrap=2.281e+00MA
+Icurr_ohmic=0.000e+00MA
+rho_fus pfuse 100 100
+integrated :  69574867.36509891
+rho_fus pfusi 100 100
+integrated :  21847073.1573237
+model_beam = 0
+density_model = 1: impurity = f*ne
+He profile found
+TR step finished
+
+========================================================================
+= fastran driver: iteration number =  3
+
+RAD step
+radiation.step() started
+model_beam = 0
+0 [81735.99790234 81735.95961779 81735.81673462 81735.48494364
+ 81734.82299495 81733.63159862 81731.6518908  81728.56347086
+ 81723.98201685 81717.45648913 81708.4659344  81696.41590564
+ 81680.63586871 81660.45255298 81635.2753324  81604.54455394
+ 81567.74085747 81524.40264302 81474.14464515 81416.67756801
+ 81351.82872912 81279.56365671 81200.11658979 81114.46009141
+ 81024.11056401 80931.05585724 80837.80523338 80747.44164134
+ 80663.72054762 80591.74386406 80538.01993651 80504.11057159
+ 80491.1307333  80505.79634197 80554.83614094 80644.9071653
+ 80781.22270774 80970.36256721 81221.0770507  81540.10702898
+ 81931.82932083 82404.4742152  82956.85671294 83578.35878883
+ 84249.31280798 84942.45558291 85623.66056501 86260.11546927
+ 86822.1624047  87265.03469658 87536.90826321 87593.89269761
+ 87404.5330295  86944.42476997 86213.82381125 85222.72537575
+ 83992.01297998 82549.10511438 80926.75246552 79184.81986677
+ 77380.62903748 75558.37556996 73749.65455768 71978.0857558
+ 70260.64294909 68610.08613865 67034.94196505 65538.95833751
+ 64123.58089695 62789.3663991  61536.70014491 60365.15445019
+ 59272.74323074 58253.55920634 57300.10997828 56406.86828713
+ 55570.05760901 54784.79761978 54046.56496935 53352.37392582
+ 52700.57879101 52077.01729042 51486.90757356 50957.40844814
+ 50513.36671672 50179.46843611 50129.28467063 50423.70829986
+ 50908.68121377 51415.52230014 51763.64850156 53888.88788462
+ 54231.32923291 51877.76560312 48372.32090134 47379.15478077
+ 49903.89717894 43203.58767337 26571.70561998 37837.19010683
+  4164.69791119]
+1 [256496.66805911 256465.31771082 256371.26328034 256214.49440876
+ 255994.99315893 255712.73300801 255367.67743982 254959.77813994
+ 254488.97279757 253955.18252015 253358.30886845 252698.23052228
+ 251974.80114518 251187.9345983  250337.70370148 249424.2812318
+ 248447.95103692 247409.1283642  246308.38127229 245146.45303986
+ 243924.28548054 242643.04306941 241304.24723136 239910.25393791
+ 238464.05793907 236969.22048415 235429.92068779 233851.00883217
+ 232238.11851695 230598.51720106 228941.15532805 227278.10970352
+ 225622.03056203 223983.70149769 222374.05061809 220804.09346633
+ 219278.44713384 217803.39954411 216392.36892775 215056.78948568
+ 213805.76502376 212658.9407342  211610.89299874 210632.58971753
+ 209686.86007665 208729.72790128 207701.12894706 206548.88882803
+ 205237.05577321 203715.04051304 201925.44643105 199829.38463011
+ 197415.62456834 194676.24149022 191627.0110807  188291.9918449
+ 184712.04407719 180931.89736249 176992.50380416 172961.28733591
+ 168902.32120466 164863.59647869 160877.4239315  156969.08044878
+ 153157.41979076 149457.39316431 145879.51613458 142427.66720847
+ 139103.20058449 135906.96605605 132840.01084142 129901.43709288
+ 127087.74719683 124392.55874454 121808.1140524  119328.82343431
+ 116952.52100415 114672.74130902 112480.58857301 110369.13803038
+ 108333.22062655 106338.30436196 104387.36318998 102531.18851648
+ 100817.88926221  99295.24929283  98287.2905599   97914.67038812
+  97912.15148629  97999.22999475  97880.38550147  99773.11858307
+ 100870.17710994 101557.55798524 106119.18766941 123211.121776
+ 141445.46463188 127177.28444132 124171.9824273  303495.98744611
+ 111669.83650457]
+2 [271248.07374745 271214.97597097 271115.68049768 270950.18069242
+ 270718.46481939 270420.51502737 270056.3059318  269625.80279668
+ 269128.95932046 268565.71503172 267935.99230251 267239.69298964
+ 266476.696272   265646.94383455 264750.53859681 263787.68567613
+ 262758.70346336 261664.04391169 260504.3139056  259280.29762461
+ 257992.97981096 256643.56984667 255233.63599027 253765.58292005
+ 252242.45591042 250667.86849522 249046.0537746  247381.91765646
+ 245631.18695163 243808.80426624 241964.87874402 240112.96094017
+ 238267.26106265 236438.92085439 234639.22251776 232879.53150718
+ 231164.32872121 229499.75793638 227899.56353915 226375.49437345
+ 224936.95738463 223604.47984558 222372.19799985 221209.45359642
+ 220077.5329638  218931.00103046 217707.57648421 216353.49346738
+ 214832.38757631 213093.31706816 211078.59494682 208749.94752512
+ 206098.07854984 203116.74488805 199823.32622503 196243.40190914
+ 192419.92512335 188399.39109044 184223.6596676  179960.98784049
+ 175676.20949236 171417.80004525 167218.1628997  163102.6765929
+ 159090.27382253 155195.9646735  151430.27429199 147796.93574362
+ 144297.11814923 140931.48970454 137700.92020748 134604.23266496
+ 131637.63961475 128794.57374626 126067.0992428  123449.45498665
+ 120939.48623889 118530.48482072 116213.03337746 113979.71869245
+ 111824.91518438 109712.46194455 107644.7954741  105673.84920473
+ 103848.79051007 102218.37808157 101114.26668193 100659.91936893
+ 100584.11605021 100600.76801836 100409.12792539 102083.15388451
+ 102932.73468217 103347.04684186 107620.34683643 124425.64718734
+ 142394.25013693 127895.99520222 124702.08847431 303889.00085572
+ 112035.52398328]
+3 [355334.44313908 355273.99891404 355099.84394692 354822.71653912
+ 354453.39166466 354002.74244135 353474.42433392 352842.67668314
+ 352073.9135269  351133.57769647 349985.3119275  348579.71413341
+ 346898.81355939 344950.00319687 342739.59749902 340273.55700213
+ 337596.93866452 334761.12872704 331784.65433748 328690.25714628
+ 325505.27093622 322242.35017341 318890.17019782 315444.9882307
+ 311904.53654083 308267.98225667 304524.18545164 300678.20879908
+ 296514.79794431 292115.94488201 287711.43438435 283348.19047665
+ 279065.69400697 274880.15911784 270807.86826809 266864.99496943
+ 263062.42560299 259408.75057819 255916.05715747 252594.04825913
+ 249449.73179106 246499.3207447  243731.38241482 241111.19731833
+ 238596.51760164 236138.80008968 233673.20344381 231143.90222718
+ 228512.34638499 225725.30259837 222722.70989967 219464.45559024
+ 215941.11381111 212145.99912084 208095.38178294 203813.19776478
+ 199341.26931219 194724.45410408 190001.76560891 185238.51598956
+ 180496.55724001 175821.25367156 171241.72190675 166780.24979193
+ 162452.88205493 158271.94229105 154245.4281549  150374.65152817
+ 146658.56763649 143095.83624857 139685.50775986 136424.67440249
+ 133308.01271983 130327.65918636 127474.5041342  124741.72401217
+ 122126.33979453 119620.7236517  117214.44229814 114899.20131777
+ 112668.61231338 110485.41484768 108351.41683835 106318.53803611
+ 104435.88744975 102752.12647875 101599.81366724 101102.43601187
+ 100987.55493828 100968.1394566  100742.74040268 102313.75267484
+ 103074.43251505 103420.43165505 107650.17532325 124434.31253178
+ 142395.83207105 127896.14307407 124702.09314858 303889.00087155
+ 112035.52398328]
+prad for Haley: [-0.35533444 -0.355274   -0.35509984 -0.35482272 -0.35445339 -0.35400274
+ -0.35347442 -0.35284268 -0.35207391 -0.35113358 -0.34998531 -0.34857971
+ -0.34689881 -0.34495    -0.3427396  -0.34027356 -0.33759694 -0.33476113
+ -0.33178465 -0.32869026 -0.32550527 -0.32224235 -0.31889017 -0.31544499
+ -0.31190454 -0.30826798 -0.30452419 -0.30067821 -0.2965148  -0.29211594
+ -0.28771143 -0.28334819 -0.27906569 -0.27488016 -0.27080787 -0.26686499
+ -0.26306243 -0.25940875 -0.25591606 -0.25259405 -0.24944973 -0.24649932
+ -0.24373138 -0.2411112  -0.23859652 -0.2361388  -0.2336732  -0.2311439
+ -0.22851235 -0.2257253  -0.22272271 -0.21946446 -0.21594111 -0.212146
+ -0.20809538 -0.2038132  -0.19934127 -0.19472445 -0.19000177 -0.18523852
+ -0.18049656 -0.17582125 -0.17124172 -0.16678025 -0.16245288 -0.15827194
+ -0.15424543 -0.15037465 -0.14665857 -0.14309584 -0.13968551 -0.13642467
+ -0.13330801 -0.13032766 -0.1274745  -0.12474172 -0.12212634 -0.11962072
+ -0.11721444 -0.1148992  -0.11266861 -0.11048541 -0.10835142 -0.10631854
+ -0.10443589 -0.10275213 -0.10159981 -0.10110244 -0.10098755 -0.10096814
+ -0.10074274 -0.10231375 -0.10307443 -0.10342043 -0.10765018 -0.12443431
+ -0.14239583 -0.12789614 -0.12470209 -0.303889   -0.11203552]
+rho_rad prad 100 100
+integrated :  26181774.234715104
+RAD step finished
+PELLET step
+pellet_model.init() started
+start dakota update
+INPELLET SN_TOTAL 0 updated
+npellet = 1
+sn_peak = [-1]
+xmid = [0.6]
+xwid = [0.1]
+[3.36849009e-10 6.10717677e-10 1.09623273e-09 1.94814864e-09
+ 3.42766581e-09 5.97079155e-09 1.02972772e-08 1.75820678e-08
+ 2.97217621e-08 4.97434853e-08 8.24242349e-08 1.35216812e-07
+ 2.19615767e-07 3.53145272e-07 5.62212283e-07 8.86144036e-07
+ 1.38281908e-06 2.13640440e-06 3.26782370e-06 4.94869659e-06
+ 7.41959318e-06 1.10135268e-05 1.61856367e-05 2.35499625e-05
+ 3.39240509e-05 4.83818250e-05 6.83146493e-05 9.54998071e-05
+ 1.32174660e-04 1.81113558e-04 2.45703181e-04 3.30010419e-04
+ 4.38835324e-04 5.77740166e-04 7.53044428e-04 9.71774933e-04
+ 1.24156037e-03 1.57046059e-03 1.96672348e-03 2.43846550e-03
+ 2.99327752e-03 3.63776306e-03 4.37702359e-03 5.21411280e-03
+ 6.14948875e-03 7.18049950e-03 8.30094155e-03 9.50073295e-03
+ 1.07657408e-02 1.20777987e-02 1.34149392e-02 1.47518566e-02
+ 1.60605981e-02 1.73114641e-02 1.84740852e-02 1.95186213e-02
+ 2.04170217e-02 2.11442700e-02 2.16795398e-02 2.20071841e-02
+ 2.21174955e-02 2.20071841e-02 2.16795398e-02 2.11442700e-02
+ 2.04170217e-02 1.95186213e-02 1.84740852e-02 1.73114641e-02
+ 1.60605981e-02 1.47518566e-02 1.34149392e-02 1.20777987e-02
+ 1.07657408e-02 9.50073295e-03 8.30094155e-03 7.18049950e-03
+ 6.14948875e-03 5.21411280e-03 4.37702359e-03 3.63776306e-03
+ 2.99327752e-03 2.43846550e-03 1.96672348e-03 1.57046059e-03
+ 1.24156037e-03 9.71774933e-04 7.53044428e-04 5.77740166e-04
+ 4.38835324e-04 3.30010419e-04 2.45703181e-04 1.81113558e-04
+ 1.32174660e-04 9.54998071e-05 6.83146493e-05 4.83818250e-05
+ 3.39240509e-05 2.35499625e-05 1.61856367e-05 1.10135268e-05
+ 7.41959318e-06]
+[6.73698018e+12 1.22143535e+13 2.19246545e+13 3.89629728e+13
+ 6.85533161e+13 1.19415831e+14 2.05945543e+14 3.51641356e+14
+ 5.94435241e+14 9.94869706e+14 1.64848470e+15 2.70433624e+15
+ 4.39231534e+15 7.06290543e+15 1.12442457e+16 1.77228807e+16
+ 2.76563816e+16 4.27280879e+16 6.53564740e+16 9.89739319e+16
+ 1.48391864e+17 2.20270536e+17 3.23712735e+17 4.70999250e+17
+ 6.78481017e+17 9.67636501e+17 1.36629299e+18 1.90999614e+18
+ 2.64349319e+18 3.62227116e+18 4.91406363e+18 6.60020839e+18
+ 8.77670649e+18 1.15548033e+19 1.50608886e+19 1.94354987e+19
+ 2.48312073e+19 3.14092119e+19 3.93344695e+19 4.87693100e+19
+ 5.98655505e+19 7.27552612e+19 8.75404719e+19 1.04282256e+20
+ 1.22989775e+20 1.43609990e+20 1.66018831e+20 1.90014659e+20
+ 2.15314817e+20 2.41555974e+20 2.68298783e+20 2.95037133e+20
+ 3.21211962e+20 3.46229283e+20 3.69481703e+20 3.90372426e+20
+ 4.08340433e+20 4.22885401e+20 4.33590796e+20 4.40143681e+20
+ 4.42349911e+20 4.40143681e+20 4.33590796e+20 4.22885401e+20
+ 4.08340433e+20 3.90372426e+20 3.69481703e+20 3.46229283e+20
+ 3.21211962e+20 2.95037133e+20 2.68298783e+20 2.41555974e+20
+ 2.15314817e+20 1.90014659e+20 1.66018831e+20 1.43609990e+20
+ 1.22989775e+20 1.04282256e+20 8.75404719e+19 7.27552612e+19
+ 5.98655505e+19 4.87693100e+19 3.93344695e+19 3.14092119e+19
+ 2.48312073e+19 1.94354987e+19 1.50608886e+19 1.15548033e+19
+ 8.77670649e+18 6.60020839e+18 4.91406363e+18 3.62227116e+18
+ 2.64349319e+18 1.90999614e+18 1.36629299e+18 9.67636501e+17
+ 6.78481017e+17 4.70999250e+17 3.23712735e+17 2.20270536e+17
+ 1.48391864e+17]
+rho sn_trans 7 100
+integrated :  2.0000376276148193e+22
+PELLET step finished
+IC step
+toric.step() called
+cur_state_file =  s000001.00001
+('Total IC power = ', 20000000.0)
+power =  20000000.0
+ using s000001.00001 as default state.
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ Prepare toric input reading machine.inp
+ ps%ns(1,0)   3.2139249205644060E+020
+ <n_e(m-3)-PS> =   2.1568747446594116E+020
+ <n_e(m-3)-Interpolated> =   2.1703384375370459E+020
+ Thermal ion name, A, Z, dens, temp = 
+ D           2           1   1.1630038013855728E+020   21.611454234300489     
+ Thermal ion name, A, Z, dens, temp = 
+ T           3           1   1.1630038013855728E+020   21.611454234300489     
+ Thermal ion name, A, Z, dens, temp = 
+ W         182          74   4820887380846610.0        21.611454234300489     
+ Thermal ion name, A, Z, dens, temp = 
+ Kr          83          36   64278498411288128.        21.611454234300489     
+ Thermal ion name, A, Z, dens, temp = 
+ He3           3           2   6.4278498411288136E+018   21.611454234300489     
+ Thermal ion name, A, Z, dens, temp = 
+ He4           4           2   3.6632630244039700E+019   21.611454234300489     
+ Fast ion name, A, Z = D_beam           2           1
+ Fast ion name, A, Z = He4_fusn           4           2
+('prepare_eqdsk', '/global/common/software/atom/perlmutter/binaries/geqxpl/default/geqxpl', 'g000001.00001')
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+  
+  G-EQdsk data accepted, maximum rel. GS error:    4.6284241638285352E-002
+  
+  Bphi is counter-clockwise viewed from above (nsnccwb = 1)
+  
+  Jphi is counter-clockwise viewed from above (nsnccwi = 1)
+  
+ equigs_write completion code (0=normal):           0
+('toric processors = ', '24')
+  -- get (restore) plasma state from file -- 
+ process_toric_output: cur_state_file = s000001.00001
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ freq_ic, picrf  alloc? T T
+ RF alloc? T         900
+    number of icrf sources =            1
+    number of species =            8           6
+ process toric output: profile and spec sizes:
+ toric mesh, PS mesh         459         101
+ toric species, PS species counts           8           6
+ powers in percent
+ total:   100.00000000000001     
+ electron total   13.021939266090003        3.5210008559361179     
+ ion totals fundamental   3.6887678810086945E-005   0.0000000000000000        0.0000000000000000        0.0000000000000000        74.054710737120431        6.5610988758404560E-011   0.0000000000000000        0.0000000000000000     
+ ion totals harmonic   0.0000000000000000        9.4023122531090308        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000     
+    number of thermal species (ps%nspec_th) =            6
+    number of icrf sources (ps%nicrf_src) =            1
+ ps%freq_ic =    0.0000000000000000     
+ ps%icrf_src_name = IC00                            
+ ps%power_ic =    20000000.000000000     
+ ICRF Power   20000000.000000000     
+   --storing toric data in current plasma state
+ Total FW Driven Current (A)   65994.687420955597     
+ Total ICRF Power (W)   20000000.000000000     
+ FWCD Effciency (A/W)   3.2997343710477797E-003
+ Total FW Driven Current from each source-> Interpolated (A)   65994.687420955554     
+ Total FW Driven Current from all sources -> Interpolated (A)   65994.687420955554     
+  *ps_update_file_write: normal exit,            5  update elements written.
+ Stored Partial RF Plasma State
+ electron power, integral
+   3308453.1471688692      Watts
+ FW ion power, integral
+   16691546.852831120      Watts
+('merged TORIC plasma state data ', '/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/rf_ic_toric_37/RF_IC_s000001.00001')
+IC step finished
+EQ step
+>>> efit.step() started
+INPUT: PRESSURE found kinetic , mapped value =  kinetic
+INPUT: RELAX_PROFILE not found, use default value: 0
+INPUT: RELAX_METRIC not found, use default value: 0.5
+INPUT: BETAN_TARGET not found, use default value: -1.0
+model_pressure = kinetic
+betan = 1.494197874495159
+INPUT: TOPOLOGY found DN , mapped value =  DN
+INPUT: ERROR not found, use default value: 1.0e-4
+INPUT: MAX_EFIT_ERROR not found, use default value: 0.1
+init_run_step = 0
+niter =  10
+*** generate kfile 0
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+ip, ip cal, ip/(ip cal) = 10.000 10.003 1.000
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+run efit
+efit, subprocess
+elapsed time =  0.340  1.297
+error_efit = 7.087e-05
+*** generate kfile 1
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 10.005 1.000
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.00018828700776949222
+diff_f = 0.00043756341006828903
+converged
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_nclass: allocating 16 Pfirsch-Schlutter moments profiles.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+  %ps_mhdeq_derive: compute R & Z minmax profiles; triangularity, etc.
+  %ps_mhdeq_derive: compute <1/B^2>, NCLASS moments, etc.
+  %ps_mhdeq_derive: compute NC sqrt-singular flux surface averages.
+  %ps_mhdeq_derive: compute profiles of Bmin, Bmax.
+  %ps_update_fromxplasma: allocating nr,nz  =          129 ,         129
+  %ps_update_fromxplasma: allocating nlim   =            5
+  %ps_mhdeq_derive: compute <1/R^2> and <|grad(rho)|^2/R^2>.
+  %ps_mhdeq_derive: compute metric averages <1/R>, <|grad(rho)|>, etc.
+Icurt=1.001e+01MA
+EQ step finished
+TR step
+fastran.step() entered
+update_next = disabled
+update_instate =  True
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+model_beam = 0
+dump_vol_profile : rho_nbi pbe 0.0
+dump_vol_profile : rho_nbi pbi 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_fus pfuse 69574867.36509891
+dump_vol_profile : rho_fus pfusi 21847073.1573237
+dump_vol_profile : rho_fus pfusth 0.0
+dump_vol_profile : rho_ecrf peech 0.0
+dump_vol_profile : rho_icrf picrf_totals 3308453.147168869
+dump_vol_profile : rho_lhrf pelh 0.0
+S_name =  ['e                               ' 'D                               '
+ 'T                               ' 'W                               '
+ 'Kr                              ' 'He3                             '
+ 'He4                             ']
+0 e                               
+1 D                               
+processing 1 D                               
+dump_vol_profile : rho_icrf picrf_totals 10.713177715304516
+2 T                               
+processing 2 T                               
+dump_vol_profile : rho_icrf picrf_totals 1880370.2672055645
+3 W                               
+processing 3 W                               
+dump_vol_profile : rho_icrf picrf_totals 7.817357468842155e-37
+4 Kr                              
+processing 4 Kr                              
+dump_vol_profile : rho_icrf picrf_totals 0.0
+5 He3                             
+processing 5 He3                             
+dump_vol_profile : rho_icrf picrf_totals 14811165.872434923
+6 He4                             
+processing 6 He4                             
+dump_vol_profile : rho_icrf picrf_totals 1.2917225772172288e-05
+dump_vol_profile : rho_lhrf pilh 0.0
+dump_vol_profile : rho_nbi tqbe 0.0
+dump_vol_profile : rho_nbi tqbi 0.0
+dump_vol_profile : rho_nbi tqbjxb 0.0
+dump_vol_profile : rho_nbi tqbth 0.0
+dump_vol_profile : rho_nbi sbedep 0.0
+dump_vol_profile : rho_nbi sbehalo 0.0
+dump_vol_profile : rho sn_trans 2.0000376276148193e+22
+dump_vol_profile : rho_rad prad 26181774.234715104
+dump_vol_profile : rho pohme 0.0
+/global/common/software/atom/perlmutter/binaries/fastran/default/xfastran_ver1.07
+ncpu =  126
+n1d  =  6
+nky  =  21
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+nspec_th = 6
+Icurt=1.000e+01MA
+Icurr_bootstrap=2.276e+00MA
+Icurr_ohmic=0.000e+00MA
+rho_fus pfuse 100 100
+integrated :  68800056.44282776
+rho_fus pfusi 100 100
+integrated :  21561457.09883548
+model_beam = 0
+density_model = 1: impurity = f*ne
+He profile found
+TR step finished
+
+========================================================================
+= fastran driver: iteration number =  4
+
+RAD step
+radiation.step() started
+model_beam = 0
+0 [82197.95164543 82197.72833267 82197.02978677 82195.76996296
+ 82193.80471448 82190.93068701 82186.8837766  82181.33715674
+ 82173.89888274 82164.10908351 82151.43675415 82135.27616534
+ 82114.96169479 82089.88071678 82059.46225573 82023.16152319
+ 81980.4764118  81930.96519174 81874.265315   81810.11327895
+ 81738.36549543 81659.02212726 81572.48387937 81479.88177519
+ 81382.82084229 81283.38595074 81184.19229134 81088.43823967
+ 81000.08211828 80924.57789381 80868.64088712 80828.78144564
+ 80803.60607642 80803.87399664 80840.38884596 80923.94252732
+ 81062.33996798 81260.2830463  81523.80671818 81856.22587864
+ 82259.2399     82738.88506827 83294.29257958 83915.06018925
+ 84580.00280917 85262.55765855 85929.16149768 86547.40210537
+ 87085.98099192 87497.90803011 87732.35421717 87745.62297693
+ 87505.88871551 86993.68236085 86212.2599336  85172.02644658
+ 83894.48192284 82408.00886661 80752.4799148  78990.68682843
+ 77177.62283502 75355.49315095 73553.84921247 71794.13243334
+ 70091.73141437 68458.06388391 66899.96703333 65420.1823065
+ 64019.98247622 62699.85761893 61460.18535024 60300.96810411
+ 59219.7573162  58209.17064866 57262.00101535 56373.03455452
+ 55538.57190849 54753.6713978  54013.87445716 53316.2453409
+ 52659.17245195 52027.40853278 51426.4821165  50885.2853895
+ 50430.8666165  50090.19842313 50043.12896917 50352.23126489
+ 50859.2491561  51391.43581056 51763.64850156 53888.88788462
+ 54231.32923291 51877.76560312 48372.32090134 47379.15478077
+ 49903.89717894 43203.58767337 26571.70561998 37837.19010683
+  4164.69791119]
+1 [257590.41668082 257558.3776719  257462.25759633 257302.04710329
+ 257077.72992731 256789.28186848 256436.66936783 256019.84768103
+ 255538.75865523 254993.3281152  254383.46286745 253709.04733319
+ 252969.96142479 252166.21109286 251297.91573168 250365.29083261
+ 249368.66728542 248308.51189674 247185.44898479 246000.28296259
+ 244754.02181615 243447.9034267  242083.65774521 240663.84253973
+ 239191.58489339 237670.58809931 236105.18342054 234500.38385361
+ 232862.09642624 231198.05035672 229517.46561072 227818.42037188
+ 226107.22532173 224406.28730494 222738.02133003 221124.68933423
+ 219578.03719338 218099.07236179 216693.63369735 215365.05735157
+ 214115.18958957 212956.81916346 211884.68299983 210872.24575082
+ 209883.11304978 208876.14075713 207794.90727185 206590.43577297
+ 205226.77984297 203652.6879604  201813.14377843 199668.10230798
+ 197203.03663655 194414.01056636 191318.82471022 187940.94528083
+ 184321.19191719 180505.11452288 176540.65987845 172498.03173292
+ 168438.80146711 164409.20985255 160439.54200418 156552.46111706
+ 152764.8806132  149090.10690069 145536.11180064 142105.37810432
+ 138799.48452859 135619.57913757 132567.03452406 129642.32720286
+ 126842.23885531 124158.91787612 121584.89968216 119114.91452413
+ 116746.57767519 114472.8206044  112284.46334219 110174.3000395
+ 108136.88124342 106134.94977873 104171.73541579 102301.77349133
+ 100577.30873852  99050.28108044  98060.02377286  97731.83710081
+  97789.30784497  97941.08617316  97880.38550147  99773.11858307
+ 100870.17710994 101557.55798524 106119.18766941 123211.121776
+ 141445.46463188 127177.28444132 124171.9824273  303495.98744611
+ 111669.83650457]
+2 [272405.36284754 272371.54003596 272270.06984082 272100.94677502
+ 271864.16100746 271559.69733553 271187.5337496  270747.63959293
+ 270239.97332151 269664.4798703  269021.08763448 268309.70507656
+ 267530.23857403 266682.72293497 265767.30876906 264784.24510388
+ 263733.89864644 262616.77425931 261433.53651035 260185.0322086
+ 258872.31383263 257496.66580076 256059.86659125 254564.5244332
+ 253013.81874616 251411.50697455 249761.97628544 248070.29726802
+ 246269.79443141 244421.02540443 242551.92047595 240661.25991114
+ 238756.59925344 236861.37101768 234998.98256439 233192.65453628
+ 231454.38813083 229784.74974017 228189.47219791 226671.79234935
+ 225233.46381329 223887.74368443 222628.90844432 221428.99891772
+ 220250.27313078 219050.3164814  217770.78249246 216361.37083791
+ 214785.86317962 212992.78723352 210926.95814856 208548.82332296
+ 205845.53355598 202814.75001801 199475.79668329 195853.58398822
+ 191990.98108897 187935.30194221 183735.39050794 179462.27330194
+ 175178.27241535 170930.13685238 166748.24047379 162655.29954381
+ 158668.26135724 154800.44955397 151059.75776984 147448.4863929
+ 143968.06437652 140619.49125435 137403.99310454 134321.85311134
+ 131369.62759894 128539.27746305 125823.15745432 123215.82391786
+ 120714.87581609 118312.95460431 116000.32822734 113769.27401525
+ 111613.85967618 109495.08370798 107415.62476542 105431.28179311
+ 103595.47092551 101961.21115956 100876.13571678 100468.59827401
+ 100455.70126582 100540.03475581 100409.12792539 102083.15388451
+ 102932.73468217 103347.04684186 107620.34683643 124425.64718734
+ 142394.25013693 127895.99520222 124702.08847431 303889.00085572
+ 112035.52398328]
+3 [356061.23458852 356000.67964858 355825.65044576 355546.07196511
+ 355171.898158   354713.16895128 354173.30502197 353528.75269149
+ 352748.78138928 351801.79235875 350654.61735194 349233.08179971
+ 347502.1728323  345484.75009667 343203.94078971 340684.98402403
+ 337975.44490046 335113.46441606 332115.32159823 329000.97350339
+ 325794.35250034 322507.67784683 319131.8992321  315663.33209137
+ 312099.63854139 308439.87057136 304671.83489798 300800.40137761
+ 296506.60322316 292091.07995644 287673.10743664 283286.67809161
+ 278965.15910969 274736.08532506 270626.78182893 266664.11976913
+ 262865.46381751 259233.0511855  255770.34873756 252478.1558283
+ 249355.62040855 246412.52807091 243638.54668857 241001.69887471
+ 238460.69753245 235969.96497    233468.04052237 230902.09112532
+ 228233.74994856 225409.28926764 222371.18731444 219078.18011504
+ 215517.38584865 211686.0262252  207602.32971543 203289.58547303
+ 198789.54288736 194147.89542173 189410.67706691 184646.00647836
+ 179913.26073644 175256.19571069 170701.90964556 166269.93133763
+ 161974.25459356 157825.47697891 153828.84957465 149984.27284969
+ 146291.12097496 142748.51752463 139355.97858505 136112.26486369
+ 133012.52698764 130047.40963791 127208.07720486 124488.01011399
+ 121883.92874968 119387.49691564 116987.954159   114676.68938833
+ 112447.00466594 110258.76955189 108114.05630769 106068.71675285
+ 104176.16172008 102489.35387151 101357.07377001 100907.75146106
+ 100857.0610472  100906.4887475  100742.74040268 102313.75267484
+ 103074.43251505 103420.43165505 107650.17532325 124434.31253178
+ 142395.83207105 127896.14307407 124702.09314858 303889.00087155
+ 112035.52398328]
+prad for Haley: [-0.35606123 -0.35600068 -0.35582565 -0.35554607 -0.3551719  -0.35471317
+ -0.35417331 -0.35352875 -0.35274878 -0.35180179 -0.35065462 -0.34923308
+ -0.34750217 -0.34548475 -0.34320394 -0.34068498 -0.33797544 -0.33511346
+ -0.33211532 -0.32900097 -0.32579435 -0.32250768 -0.3191319  -0.31566333
+ -0.31209964 -0.30843987 -0.30467183 -0.3008004  -0.2965066  -0.29209108
+ -0.28767311 -0.28328668 -0.27896516 -0.27473609 -0.27062678 -0.26666412
+ -0.26286546 -0.25923305 -0.25577035 -0.25247816 -0.24935562 -0.24641253
+ -0.24363855 -0.2410017  -0.2384607  -0.23596996 -0.23346804 -0.23090209
+ -0.22823375 -0.22540929 -0.22237119 -0.21907818 -0.21551739 -0.21168603
+ -0.20760233 -0.20328959 -0.19878954 -0.1941479  -0.18941068 -0.18464601
+ -0.17991326 -0.1752562  -0.17070191 -0.16626993 -0.16197425 -0.15782548
+ -0.15382885 -0.14998427 -0.14629112 -0.14274852 -0.13935598 -0.13611226
+ -0.13301253 -0.13004741 -0.12720808 -0.12448801 -0.12188393 -0.1193875
+ -0.11698795 -0.11467669 -0.112447   -0.11025877 -0.10811406 -0.10606872
+ -0.10417616 -0.10248935 -0.10135707 -0.10090775 -0.10085706 -0.10090649
+ -0.10074274 -0.10231375 -0.10307443 -0.10342043 -0.10765018 -0.12443431
+ -0.14239583 -0.12789614 -0.12470209 -0.303889   -0.11203552]
+rho_rad prad 100 100
+integrated :  26159946.01267517
+RAD step finished
+PELLET step
+pellet_model.init() started
+start dakota update
+INPELLET SN_TOTAL 0 updated
+npellet = 1
+sn_peak = [-1]
+xmid = [0.6]
+xwid = [0.1]
+[3.36758231e-10 6.10553094e-10 1.09593730e-09 1.94762363e-09
+ 3.42674208e-09 5.96918248e-09 1.02945021e-08 1.75773296e-08
+ 2.97137523e-08 4.97300799e-08 8.24020223e-08 1.35180373e-07
+ 2.19556583e-07 3.53050102e-07 5.62060772e-07 8.85905228e-07
+ 1.38244642e-06 2.13582866e-06 3.26694305e-06 4.94736297e-06
+ 7.41759366e-06 1.10105588e-05 1.61812749e-05 2.35436160e-05
+ 3.39149086e-05 4.83687866e-05 6.82962391e-05 9.54740708e-05
+ 1.32139040e-04 1.81064750e-04 2.45636967e-04 3.29921484e-04
+ 4.38717062e-04 5.77584470e-04 7.52841489e-04 9.71513049e-04
+ 1.24122578e-03 1.57003737e-03 1.96619346e-03 2.43780836e-03
+ 2.99247086e-03 3.63678272e-03 4.37584403e-03 5.21270764e-03
+ 6.14783152e-03 7.17856442e-03 8.29870453e-03 9.49817259e-03
+ 1.07628396e-02 1.20745438e-02 1.34113240e-02 1.47478811e-02
+ 1.60562699e-02 1.73067988e-02 1.84691066e-02 1.95133612e-02
+ 2.04115195e-02 2.11385718e-02 2.16736973e-02 2.20012533e-02
+ 2.21115351e-02 2.20012533e-02 2.16736973e-02 2.11385718e-02
+ 2.04115195e-02 1.95133612e-02 1.84691066e-02 1.73067988e-02
+ 1.60562699e-02 1.47478811e-02 1.34113240e-02 1.20745438e-02
+ 1.07628396e-02 9.49817259e-03 8.29870453e-03 7.17856442e-03
+ 6.14783152e-03 5.21270764e-03 4.37584403e-03 3.63678272e-03
+ 2.99247086e-03 2.43780836e-03 1.96619346e-03 1.57003737e-03
+ 1.24122578e-03 9.71513049e-04 7.52841489e-04 5.77584470e-04
+ 4.38717062e-04 3.29921484e-04 2.45636967e-04 1.81064750e-04
+ 1.32139040e-04 9.54740708e-05 6.82962391e-05 4.83687866e-05
+ 3.39149086e-05 2.35436160e-05 1.61812749e-05 1.10105588e-05
+ 7.41759366e-06]
+[6.73516463e+12 1.22110619e+13 2.19187460e+13 3.89524726e+13
+ 6.85348416e+13 1.19383650e+14 2.05890043e+14 3.51546591e+14
+ 5.94275046e+14 9.94601598e+14 1.64804045e+15 2.70360745e+15
+ 4.39113165e+15 7.06100204e+15 1.12412154e+16 1.77181046e+16
+ 2.76489285e+16 4.27165731e+16 6.53388610e+16 9.89472593e+16
+ 1.48351873e+17 2.20211175e+17 3.23625497e+17 4.70872320e+17
+ 6.78298173e+17 9.67375732e+17 1.36592478e+18 1.90948142e+18
+ 2.64278080e+18 3.62129499e+18 4.91273933e+18 6.59842969e+18
+ 8.77434125e+18 1.15516894e+19 1.50568298e+19 1.94302610e+19
+ 2.48245155e+19 3.14007474e+19 3.93238693e+19 4.87561671e+19
+ 5.98494172e+19 7.27356543e+19 8.75168805e+19 1.04254153e+20
+ 1.22956630e+20 1.43571288e+20 1.65974091e+20 1.89963452e+20
+ 2.15256792e+20 2.41490877e+20 2.68226479e+20 2.94957623e+20
+ 3.21125398e+20 3.46135977e+20 3.69382131e+20 3.90267224e+20
+ 4.08230389e+20 4.22771437e+20 4.33473947e+20 4.40025067e+20
+ 4.42230701e+20 4.40025067e+20 4.33473947e+20 4.22771437e+20
+ 4.08230389e+20 3.90267224e+20 3.69382131e+20 3.46135977e+20
+ 3.21125398e+20 2.94957623e+20 2.68226479e+20 2.41490877e+20
+ 2.15256792e+20 1.89963452e+20 1.65974091e+20 1.43571288e+20
+ 1.22956630e+20 1.04254153e+20 8.75168805e+19 7.27356543e+19
+ 5.98494172e+19 4.87561671e+19 3.93238693e+19 3.14007474e+19
+ 2.48245155e+19 1.94302610e+19 1.50568298e+19 1.15516894e+19
+ 8.77434125e+18 6.59842969e+18 4.91273933e+18 3.62129499e+18
+ 2.64278080e+18 1.90948142e+18 1.36592478e+18 9.67375732e+17
+ 6.78298173e+17 4.70872320e+17 3.23625497e+17 2.20211175e+17
+ 1.48351873e+17]
+rho sn_trans 7 100
+integrated :  2.0000196119551774e+22
+PELLET step finished
+IC step
+toric.step() called
+cur_state_file =  s000001.00001
+('Total IC power = ', 20000000.0)
+power =  20000000.0
+ using s000001.00001 as default state.
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ Prepare toric input reading machine.inp
+ ps%ns(1,0)   3.2208375945804828E+020
+ <n_e(m-3)-PS> =   2.1555699729086218E+020
+ <n_e(m-3)-Interpolated> =   2.1689813375686669E+020
+ Thermal ion name, A, Z, dens, temp = 
+ D           2           1   1.1689484674049465E+020   21.383337616576764     
+ Thermal ion name, A, Z, dens, temp = 
+ T           3           1   1.1689484674049465E+020   21.383337616576764     
+ Thermal ion name, A, Z, dens, temp = 
+ W         182          74   4831256391870724.0        21.383337616576764     
+ Thermal ion name, A, Z, dens, temp = 
+ Kr          83          36   64416751891609656.        21.383337616576764     
+ Thermal ion name, A, Z, dens, temp = 
+ He3           3           2   6.4416751891609651E+018   21.383337616576764     
+ Thermal ion name, A, Z, dens, temp = 
+ He4           4           2   3.6367099778820317E+019   21.383337616576764     
+ Fast ion name, A, Z = D_beam           2           1
+ Fast ion name, A, Z = He4_fusn           4           2
+('prepare_eqdsk', '/global/common/software/atom/perlmutter/binaries/geqxpl/default/geqxpl', 'g000001.00001')
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+  
+  G-EQdsk data accepted, maximum rel. GS error:    4.5286625248706518E-002
+  
+  Bphi is counter-clockwise viewed from above (nsnccwb = 1)
+  
+  Jphi is counter-clockwise viewed from above (nsnccwi = 1)
+  
+ equigs_write completion code (0=normal):           0
+('toric processors = ', '24')
+  -- get (restore) plasma state from file -- 
+ process_toric_output: cur_state_file = s000001.00001
+  ps_init_tag: Plasma State v2.055 f90 module initialization.
+ freq_ic, picrf  alloc? T T
+ RF alloc? T         900
+    number of icrf sources =            1
+    number of species =            8           6
+ process toric output: profile and spec sizes:
+ toric mesh, PS mesh         459         101
+ toric species, PS species counts           8           6
+ powers in percent
+ total:   100.00000000000003     
+ electron total   12.951466122364561        3.4634622442331131     
+ ion totals fundamental   3.6947061106508299E-005   0.0000000000000000        0.0000000000000000        0.0000000000000000        74.209344238578197        6.6190329332541853E-011   0.0000000000000000        0.0000000000000000     
+ ion totals harmonic   0.0000000000000000        9.3756904476968455        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000        0.0000000000000000     
+    number of thermal species (ps%nspec_th) =            6
+    number of icrf sources (ps%nicrf_src) =            1
+ ps%freq_ic =    0.0000000000000000     
+ ps%icrf_src_name = IC00                            
+ ps%power_ic =    20000000.000000000     
+ ICRF Power   20000000.000000000     
+   --storing toric data in current plasma state
+ Total FW Driven Current (A)   65404.178794860149     
+ Total ICRF Power (W)   20000000.000000000     
+ FWCD Effciency (A/W)   3.2702089397430075E-003
+ Total FW Driven Current from each source-> Interpolated (A)   65404.178794860112     
+ Total FW Driven Current from all sources -> Interpolated (A)   65404.178794860112     
+  *ps_update_file_write: normal exit,            5  update elements written.
+ Stored Partial RF Plasma State
+ electron power, integral
+   3282803.5614228672      Watts
+ FW ion power, integral
+   16717196.438577143      Watts
+('merged TORIC plasma state data ', '/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/rf_ic_toric_37/RF_IC_s000001.00001')
+IC step finished
+EQ step
+>>> efit.step() started
+INPUT: PRESSURE found kinetic , mapped value =  kinetic
+INPUT: RELAX_PROFILE not found, use default value: 0
+INPUT: RELAX_METRIC not found, use default value: 0.5
+INPUT: BETAN_TARGET not found, use default value: -1.0
+model_pressure = kinetic
+betan = 1.4875002370619643
+INPUT: TOPOLOGY found DN , mapped value =  DN
+INPUT: ERROR not found, use default value: 1.0e-4
+INPUT: MAX_EFIT_ERROR not found, use default value: 0.1
+init_run_step = 0
+niter =  10
+*** generate kfile 0
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+ip, ip cal, ip/(ip cal) = 10.000 10.003 1.000
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+run efit
+efit, subprocess
+elapsed time =  0.348  1.246
+error_efit = 7.097e-05
+*** generate kfile 1
+apply underrelaxation
+r0 = 4.55
+b0 = 11.0
+ip = 9999999.995
+inmtric under-relax: 0.5
+ip, ip cal, ip/(ip cal) = 10.000 10.002 1.000
+weigting upper xpoint: [2, 3, 4, 5]
+weigting lower xpoint: [9, 10, 11, 12]
+diff_p = 0.00010932029458344714
+diff_f = 0.00011468942710637913
+converged
+Icurt=1.000e+01MA
+EQ step finished
+TR step
+fastran.step() entered
+update_next = disabled
+update_instate =  True
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+model_beam = 0
+dump_vol_profile : rho_nbi pbe 0.0
+dump_vol_profile : rho_nbi pbi 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_nbi pbth 0.0
+dump_vol_profile : rho_fus pfuse 68800056.44282776
+dump_vol_profile : rho_fus pfusi 21561457.09883548
+dump_vol_profile : rho_fus pfusth 0.0
+dump_vol_profile : rho_ecrf peech 0.0
+dump_vol_profile : rho_icrf picrf_totals 3282803.5614228672
+dump_vol_profile : rho_lhrf pelh 0.0
+S_name =  ['e                               ' 'D                               '
+ 'T                               ' 'W                               '
+ 'Kr                              ' 'He3                             '
+ 'He4                             ']
+0 e                               
+1 D                               
+processing 1 D                               
+dump_vol_profile : rho_icrf picrf_totals 10.790075765948663
+2 T                               
+processing 2 T                               
+dump_vol_profile : rho_icrf picrf_totals 1875067.3623593145
+3 W                               
+processing 3 W                               
+dump_vol_profile : rho_icrf picrf_totals 7.959306487749853e-37
+4 Kr                              
+processing 4 Kr                              
+dump_vol_profile : rho_icrf picrf_totals 0.0
+5 He3                             
+processing 5 He3                             
+dump_vol_profile : rho_icrf picrf_totals 14842118.286129035
+6 He4                             
+processing 6 He4                             
+dump_vol_profile : rho_icrf picrf_totals 1.3028410494083259e-05
+dump_vol_profile : rho_lhrf pilh 0.0
+dump_vol_profile : rho_nbi tqbe 0.0
+dump_vol_profile : rho_nbi tqbi 0.0
+dump_vol_profile : rho_nbi tqbjxb 0.0
+dump_vol_profile : rho_nbi tqbth 0.0
+dump_vol_profile : rho_nbi sbedep 0.0
+dump_vol_profile : rho_nbi sbehalo 0.0
+dump_vol_profile : rho sn_trans 2.0000196119551774e+22
+dump_vol_profile : rho_rad prad 26159946.01267517
+dump_vol_profile : rho pohme 0.0
+/global/common/software/atom/perlmutter/binaries/fastran/default/xfastran_ver1.07
+ncpu =  126
+n1d  =  6
+nky  =  21
+[1, 1, 74, 36, 2, 2]
+['D', 'T', 'W', 'Kr', 'He3', 'He4']
+ion D
+ion T
+imp W
+imp Kr
+imp He3
+He4 found
+nspec_th = 6
+Icurt=1.000e+01MA
+Icurr_bootstrap=2.274e+00MA
+Icurr_ohmic=0.000e+00MA
+rho_fus pfuse 100 100
+integrated :  68425121.84485072
+rho_fus pfusi 100 100
+integrated :  21421860.60732897
+model_beam = 0
+density_model = 1: impurity = f*ne
+He profile found
+TR step finished
+
+========================================================================
+= fastran driver: finalize
+
+EQ0 finalize
+>>> efit.finalize() started
+EQ0 finalize finished
+TR0 finalize
+fastran.finalize() entered
+TR0 finalize finished
+RAD finalize
+radiation.finalize() called
+RAD finalize finished
+PELLET finalize
+pellet_model.finalize() called
+PELLET finalize finished
+IC finalize
+toric.finalize() called
+IC finalize finished
+EQ finalize
+>>> efit.finalize() started
+EQ finalize finished
+TR finalize
+fastran.finalize() entered
+TR finalize finished
+********************************************************************************
+FASTRAN DIRVER FINALIZE
+/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/plasma_state/a000001.00001
+/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/plasma_state/s000001.00001
+/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/plasma_state/g000001.00001
+/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/plasma_state/i000001.00001
+/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/plasma_state/a000001.00006
+/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0002/SCAN/simulation_2346554_0003/work/plasma_state/f000001.00001

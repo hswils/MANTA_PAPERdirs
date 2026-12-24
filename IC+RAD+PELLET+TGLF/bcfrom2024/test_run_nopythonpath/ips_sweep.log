@@ -1,0 +1,12 @@
+2026-12-14 13:00:54,777 FRAMEWORK       WARNING  Missing INIT specification in config file for simulation fastran_FPP_000001
+2026-12-14 13:00:55,006 FRAMEWORK       WARNING  RM: listOfNodes = [('nid005115', 128), ('nid006143', 128), ('nid006819', 128)]
+2026-12-14 13:00:55,007 FRAMEWORK       WARNING  RM: max_ppn = 128 
+2026-12-14 13:00:55,007 FRAMEWORK       WARNING  Using user set procs per node: 128
+2026-12-14 13:00:55,007 FRAMEWORK       WARNING  RM: 3 nodes and 128 processors per node
+2026-12-14 13:00:55,081 FWK_COMP_PortalBridge_3 WARNING  Missing USER_W3_DIR configuration - disabling web-visible logging
+2026-12-14 13:00:55,626 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109216
+2026-12-14 13:01:04,322 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109217
+2026-12-14 13:01:04,863 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109219
+2026-12-14 13:01:26,755 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_943495_0002@fastran_driver@23 : (Exception('component call'),)
+2026-12-14 13:01:27,287 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_943495_0000@fastran_driver@5 : (Exception('component call'),)
+2026-12-14 13:01:27,468 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_943495_0001@fastran_driver@14 : (Exception('component call'),)

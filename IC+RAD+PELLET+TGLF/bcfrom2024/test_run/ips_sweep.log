@@ -1,0 +1,22 @@
+2026-12-11 11:47:21,693 FRAMEWORK       WARNING  Missing INIT specification in config file for simulation fastran_FPP_000001
+2026-12-11 11:47:21,900 FRAMEWORK       WARNING  RM: listOfNodes = [('nid004203', 128), ('nid004204', 128), ('nid004997', 128), ('nid005064', 128), ('nid005158', 128), ('nid005188', 128), ('nid005202', 128), ('nid006378', 128), ('nid006379', 128)]
+2026-12-11 11:47:21,900 FRAMEWORK       WARNING  RM: max_ppn = 128 
+2026-12-11 11:47:21,900 FRAMEWORK       WARNING  Using user set procs per node: 128
+2026-12-11 11:47:21,900 FRAMEWORK       WARNING  RM: 9 nodes and 128 processors per node
+2026-12-11 11:47:21,973 FWK_COMP_PortalBridge_3 WARNING  Missing USER_W3_DIR configuration - disabling web-visible logging
+2026-12-11 11:47:33,098 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109201
+2026-12-11 11:47:33,612 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109202
+2026-12-11 11:47:33,825 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109203
+2026-12-11 11:47:33,825 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109205
+2026-12-11 11:47:34,350 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109206
+2026-12-11 11:47:34,935 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109209
+2026-12-11 11:47:34,935 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/109210
+2026-12-11 11:47:56,902 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_644584_0001@fastran_driver@14 : (Exception('component call'),)
+2026-12-11 11:47:57,318 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_644584_0002@fastran_driver@23 : (Exception('component call'),)
+2026-12-11 11:47:57,436 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_644584_0008@fastran_driver@77 : (Exception('component call'),)
+2026-12-11 11:47:57,456 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_644584_0007@fastran_driver@68 : (Exception('component call'),)
+2026-12-11 11:47:57,474 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_644584_0006@fastran_driver@59 : (Exception('component call'),)
+2026-12-11 11:47:57,498 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_644584_0000@fastran_driver@5 : (Exception('component call'),)
+2026-12-11 11:47:57,558 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_644584_0005@fastran_driver@50 : (Exception('component call'),)
+2026-12-11 11:47:57,609 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_644584_0004@fastran_driver@41 : (Exception('component call'),)
+2026-12-11 11:47:57,904 FRAMEWORK       ERROR    received a failure message from component fastran_FPP_000001_644584_0003@fastran_driver@32 : (Exception('component call'),)

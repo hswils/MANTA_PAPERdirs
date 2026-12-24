@@ -1,0 +1,60 @@
+NCAPTC: : NetCDF: Variable not found
+Warning: ieee_overflow is signaling
+Warning: ieee_underflow is signaling
+Warning: ieee_inexact is signaling
+FORTRAN STOP
+ solver
+ /global/common/software/atom/perlmutter/data/greentable/
+ /global/common/software/atom/perlmutter/data/greentable/
+
+          EFITD Version  07/09/2014
+
+
+ type mode (2=file, 3=snap, 4=time, 5=input, 6=com file, 7=snap_ext):
+
+ number of time slices?
+
+ type input file names:
+ #
+ table_dir = </global/common/software/atom/perlmutter/data/greentable/>
+
+  ----- time =     5 ms ----- ( 0)
+ it=  1 chi2=0.00E+00 zm= 7.53E-03 err=5.202E+00 dz= 7.535E-03 chigam= 0.00E+00
+ it=  2 chi2=0.00E+00 zm= 1.09E-02 err=9.048E-01 dz= 3.364E-03 chigam= 0.00E+00
+ it=  3 chi2=0.00E+00 zm= 1.34E-02 err=5.252E-01 dz= 2.542E-03 chigam= 0.00E+00
+ it=  4 chi2=0.00E+00 zm= 1.54E-02 err=3.060E-01 dz= 1.913E-03 chigam= 0.00E+00
+ it=  5 chi2=0.00E+00 zm= 1.68E-02 err=1.807E-01 dz= 1.449E-03 chigam= 0.00E+00
+ it=  6 chi2=0.00E+00 zm= 1.79E-02 err=1.113E-01 dz= 1.097E-03 chigam= 0.00E+00
+ it=  7 chi2=0.00E+00 zm= 1.87E-02 err=6.277E-02 dz= 8.147E-04 chigam= 0.00E+00
+ it=  8 chi2=0.00E+00 zm= 1.93E-02 err=4.048E-02 dz= 6.026E-04 chigam= 0.00E+00
+ it=  9 chi2=0.00E+00 zm= 1.98E-02 err=2.362E-02 dz= 4.447E-04 chigam= 0.00E+00
+ it= 10 chi2=0.00E+00 zm= 2.01E-02 err=1.699E-02 dz= 3.257E-04 chigam= 0.00E+00
+ it= 11 chi2=0.00E+00 zm= 2.03E-02 err=1.006E-02 dz= 2.383E-04 chigam= 0.00E+00
+ it= 12 chi2=0.00E+00 zm= 2.05E-02 err=7.353E-03 dz= 1.716E-04 chigam= 0.00E+00
+ it= 13 chi2=0.00E+00 zm= 2.06E-02 err=4.332E-03 dz= 1.224E-04 chigam= 0.00E+00
+ it= 14 chi2=0.00E+00 zm= 2.07E-02 err=2.117E-03 dz= 8.629E-05 chigam= 0.00E+00
+ it= 15 chi2=0.00E+00 zm= 2.08E-02 err=1.326E-03 dz= 5.943E-05 chigam= 0.00E+00
+ it= 16 chi2=0.00E+00 zm= 2.08E-02 err=1.698E-03 dz= 4.097E-05 chigam= 0.00E+00
+ it= 17 chi2=0.00E+00 zm= 2.08E-02 err=7.367E-04 dz= 2.884E-05 chigam= 0.00E+00
+ it= 18 chi2=0.00E+00 zm= 2.09E-02 err=2.931E-04 dz= 2.035E-05 chigam= 0.00E+00
+ it= 19 chi2=0.00E+00 zm= 2.09E-02 err=2.139E-04 dz= 1.440E-05 chigam= 0.00E+00
+ it= 20 chi2=0.00E+00 zm= 2.09E-02 err=1.663E-04 dz= 1.021E-05 chigam= 0.00E+00
+ it= 21 chi2=0.00E+00 zm= 2.09E-02 err=1.291E-04 dz= 7.261E-06 chigam= 0.00E+00
+ it= 22 chi2=0.00E+00 zm= 2.09E-02 err=9.673E-05 dz= 5.173E-06 chigam= 0.00E+00
+
+      ******************** EFITD129 x 129  output ********************
+
+       data used:   
+  0 flux loops
+  0 magnetic probes(i)
+  0 full rogowski
+  0 diamagnetic loop
+
+
+ shot #   =          1 time(ms) =          5 chi**2   =  0.000E+00
+ betat(%) =      1.343 betap    =      0.683 li       =      0.857
+ vol(cm3) =  0.782E+07 rout(cm) =    172.235 zout(cm) =      0.726
+ elong    =      1.352 utriang  =     -0.370 ltriang  =     -0.338
+ a(cm)    =     41.465 lin(cm)  = ********** lout(cm) =     10.476
+ ltop(cm) = ********** q*       =      2.356 rc(cm)   =    177.317
+ zc(cm)   =      1.822 bt0(t)   =      2.000 qout     =      2.233

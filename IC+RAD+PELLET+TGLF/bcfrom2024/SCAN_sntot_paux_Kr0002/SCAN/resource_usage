@@ -1,0 +1,206 @@
+# host: perlmutter
+# total nodes: 9
+# processors per node: 128
+using accurate nodes: True
+# time (in seconds since the | available | allocated | percent allocated | processes | percent used | notes 
+#   resource manager started |           |           |                   |           |              |
+#-----------------------------------------------------------------------------------------------------------
+                     0.24957 |      1152 |         0 |              0.00 |         0 |        0.00  #  initial state of resources
+                    31.81203 |      1024 |       128 |             11.11 |         1 |        0.09  #  allocation for task 1 using whole nodes
+                    31.81325 |       896 |       256 |             22.22 |         2 |        0.17  #  allocation for task 2 using whole nodes
+                    31.81392 |       768 |       384 |             33.33 |         3 |        0.26  #  allocation for task 3 using whole nodes
+                    31.83567 |       640 |       512 |             44.44 |         4 |        0.35  #  allocation for task 4 using whole nodes
+                    31.89465 |       512 |       640 |             55.56 |         5 |        0.43  #  allocation for task 5 using whole nodes
+                    31.89531 |       384 |       768 |             66.67 |         6 |        0.52  #  allocation for task 6 using whole nodes
+                    31.96168 |       256 |       896 |             77.78 |         7 |        0.61  #  allocation for task 7 using whole nodes
+                    32.00766 |       128 |      1024 |             88.89 |         8 |        0.69  #  allocation for task 8 using whole nodes
+                    32.06646 |         0 |      1152 |            100.00 |         9 |        0.78  #  allocation for task 9 using whole nodes
+                    33.04444 |       128 |      1024 |             88.89 |         8 |        0.69  #  released nodes for task 1
+                    33.29406 |       256 |       896 |             77.78 |         7 |        0.61  #  released nodes for task 2
+                    33.31756 |       384 |       768 |             66.67 |         6 |        0.52  #  released nodes for task 6
+                    33.37860 |       512 |       640 |             55.56 |         5 |        0.43  #  released nodes for task 7
+                    33.40589 |       640 |       512 |             44.44 |         4 |        0.35  #  released nodes for task 3
+                    33.42056 |       768 |       384 |             33.33 |         3 |        0.26  #  released nodes for task 8
+                    33.42829 |       896 |       256 |             22.22 |         2 |        0.17  #  released nodes for task 5
+                    33.43126 |      1024 |       128 |             11.11 |         1 |        0.09  #  released nodes for task 4
+                    33.49524 |      1152 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 9
+                    35.17057 |      1024 |       128 |             11.11 |        24 |        2.08  #  allocation for task 10 using whole nodes
+                    35.17126 |       896 |       256 |             22.22 |        48 |        4.17  #  allocation for task 11 using whole nodes
+                    35.17162 |       768 |       384 |             33.33 |        72 |        6.25  #  allocation for task 12 using whole nodes
+                    35.19573 |       640 |       512 |             44.44 |        96 |        8.33  #  allocation for task 13 using whole nodes
+                    35.22072 |       512 |       640 |             55.56 |       120 |       10.42  #  allocation for task 14 using whole nodes
+                    35.22657 |       384 |       768 |             66.67 |       144 |       12.50  #  allocation for task 15 using whole nodes
+                    35.22822 |       256 |       896 |             77.78 |       168 |       14.58  #  allocation for task 16 using whole nodes
+                    35.23654 |       128 |      1024 |             88.89 |       192 |       16.67  #  allocation for task 17 using whole nodes
+                    35.24197 |         0 |      1152 |            100.00 |       216 |       18.75  #  allocation for task 18 using whole nodes
+                   380.84246 |       128 |      1024 |             88.89 |       192 |       16.67  #  released nodes for task 17
+                   381.03431 |       256 |       896 |             77.78 |       168 |       14.58  #  released nodes for task 10
+                   382.48560 |       384 |       768 |             66.67 |       144 |       12.50  #  released nodes for task 16
+                   382.61203 |       512 |       640 |             55.56 |       120 |       10.42  #  released nodes for task 18
+                   383.15789 |       640 |       512 |             44.44 |        96 |        8.33  #  released nodes for task 13
+                   383.61570 |       768 |       384 |             33.33 |        72 |        6.25  #  released nodes for task 12
+                   383.95864 |       896 |       256 |             22.22 |        48 |        4.17  #  released nodes for task 15
+                   384.43490 |      1024 |       128 |             11.11 |        24 |        2.08  #  released nodes for task 14
+                   385.83985 |      1152 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 11
+                   386.77658 |      1024 |       128 |             11.11 |       126 |       10.94  #  allocation for task 19 using whole nodes
+                   386.77729 |       896 |       256 |             22.22 |       252 |       21.88  #  allocation for task 20 using whole nodes
+                   387.90809 |       768 |       384 |             33.33 |       378 |       32.81  #  allocation for task 21 using whole nodes
+                   388.02663 |       640 |       512 |             44.44 |       504 |       43.75  #  allocation for task 22 using whole nodes
+                   388.28631 |       512 |       640 |             55.56 |       630 |       54.69  #  allocation for task 23 using whole nodes
+                   388.41134 |       384 |       768 |             66.67 |       756 |       65.62  #  allocation for task 24 using whole nodes
+                   389.32989 |       256 |       896 |             77.78 |       882 |       76.56  #  allocation for task 25 using whole nodes
+                   389.83977 |       128 |      1024 |             88.89 |      1008 |       87.50  #  allocation for task 26 using whole nodes
+                   391.89542 |         0 |      1152 |            100.00 |      1134 |       98.44  #  allocation for task 27 using whole nodes
+                   440.70565 |       128 |      1024 |             88.89 |      1008 |       87.50  #  released nodes for task 23
+                   441.04555 |       256 |       896 |             77.78 |       882 |       76.56  #  released nodes for task 22
+                   441.22391 |       384 |       768 |             66.67 |       756 |       65.62  #  released nodes for task 24
+                   441.36975 |       512 |       640 |             55.56 |       630 |       54.69  #  released nodes for task 21
+                   441.38137 |       640 |       512 |             44.44 |       504 |       43.75  #  released nodes for task 20
+                   442.18323 |       768 |       384 |             33.33 |       378 |       32.81  #  released nodes for task 25
+                   442.41314 |       640 |       512 |             44.44 |       402 |       34.90  #  allocation for task 28 using whole nodes
+                   442.76698 |       512 |       640 |             55.56 |       426 |       36.98  #  allocation for task 29 using whole nodes
+                   442.89324 |       640 |       512 |             44.44 |       300 |       26.04  #  released nodes for task 26
+                   442.95671 |       512 |       640 |             55.56 |       324 |       28.12  #  allocation for task 30 using whole nodes
+                   443.12028 |       384 |       768 |             66.67 |       348 |       30.21  #  allocation for task 31 using whole nodes
+                   443.12761 |       256 |       896 |             77.78 |       372 |       32.29  #  allocation for task 32 using whole nodes
+                   443.93993 |       128 |      1024 |             88.89 |       396 |       34.38  #  allocation for task 33 using whole nodes
+                   444.56684 |       256 |       896 |             77.78 |       270 |       23.44  #  released nodes for task 19
+                   444.66656 |       128 |      1024 |             88.89 |       294 |       25.52  #  allocation for task 34 using whole nodes
+                   445.50575 |       256 |       896 |             77.78 |       168 |       14.58  #  released nodes for task 27
+                   446.38616 |       128 |      1024 |             88.89 |       192 |       16.67  #  allocation for task 35 using whole nodes
+                   447.36099 |         0 |      1152 |            100.00 |       216 |       18.75  #  allocation for task 36 using whole nodes
+                   783.65243 |       128 |      1024 |             88.89 |       192 |       16.67  #  released nodes for task 29
+                   783.87545 |       256 |       896 |             77.78 |       168 |       14.58  #  released nodes for task 31
+                   784.35389 |       384 |       768 |             66.67 |       144 |       12.50  #  released nodes for task 32
+                   784.89941 |       512 |       640 |             55.56 |       120 |       10.42  #  released nodes for task 28
+                   785.46997 |       640 |       512 |             44.44 |        96 |        8.33  #  released nodes for task 33
+                   788.32387 |       768 |       384 |             33.33 |        72 |        6.25  #  released nodes for task 34
+                   788.58162 |       896 |       256 |             22.22 |        48 |        4.17  #  released nodes for task 35
+                   788.83641 |      1024 |       128 |             11.11 |        24 |        2.08  #  released nodes for task 30
+                   789.02997 |       896 |       256 |             22.22 |       150 |       13.02  #  allocation for task 37 using whole nodes
+                   789.06250 |       768 |       384 |             33.33 |       276 |       23.96  #  allocation for task 38 using whole nodes
+                   789.64037 |       640 |       512 |             44.44 |       402 |       34.90  #  allocation for task 39 using whole nodes
+                   789.72340 |       512 |       640 |             55.56 |       528 |       45.83  #  allocation for task 40 using whole nodes
+                   789.88934 |       640 |       512 |             44.44 |       504 |       43.75  #  released nodes for task 36
+                   790.77318 |       512 |       640 |             55.56 |       630 |       54.69  #  allocation for task 41 using whole nodes
+                   793.57806 |       384 |       768 |             66.67 |       756 |       65.62  #  allocation for task 42 using whole nodes
+                   793.64448 |       256 |       896 |             77.78 |       882 |       76.56  #  allocation for task 43 using whole nodes
+                   793.86719 |       128 |      1024 |             88.89 |      1008 |       87.50  #  allocation for task 44 using whole nodes
+                   795.62331 |         0 |      1152 |            100.00 |      1134 |       98.44  #  allocation for task 45 using whole nodes
+                   841.32478 |       128 |      1024 |             88.89 |      1008 |       87.50  #  released nodes for task 37
+                   841.39045 |       256 |       896 |             77.78 |       882 |       76.56  #  released nodes for task 39
+                   841.48661 |       384 |       768 |             66.67 |       756 |       65.62  #  released nodes for task 38
+                   843.24405 |       256 |       896 |             77.78 |       780 |       67.71  #  allocation for task 46 using whole nodes
+                   843.26459 |       128 |      1024 |             88.89 |       804 |       69.79  #  allocation for task 47 using whole nodes
+                   843.26833 |         0 |      1152 |            100.00 |       828 |       71.88  #  allocation for task 48 using whole nodes
+                   843.36349 |       128 |      1024 |             88.89 |       702 |       60.94  #  released nodes for task 40
+                   843.71382 |       256 |       896 |             77.78 |       576 |       50.00  #  released nodes for task 41
+                   845.10807 |       128 |      1024 |             88.89 |       600 |       52.08  #  allocation for task 49 using whole nodes
+                   845.42487 |         0 |      1152 |            100.00 |       624 |       54.17  #  allocation for task 50 using whole nodes
+                   846.87792 |       128 |      1024 |             88.89 |       498 |       43.23  #  released nodes for task 42
+                   847.29117 |       256 |       896 |             77.78 |       372 |       32.29  #  released nodes for task 43
+                   847.57414 |       384 |       768 |             66.67 |       246 |       21.35  #  released nodes for task 44
+                   848.42300 |       512 |       640 |             55.56 |       120 |       10.42  #  released nodes for task 45
+                   848.61146 |       384 |       768 |             66.67 |       144 |       12.50  #  allocation for task 51 using whole nodes
+                   849.01452 |       256 |       896 |             77.78 |       168 |       14.58  #  allocation for task 52 using whole nodes
+                   849.30834 |       128 |      1024 |             88.89 |       192 |       16.67  #  allocation for task 53 using whole nodes
+                   850.16421 |         0 |      1152 |            100.00 |       216 |       18.75  #  allocation for task 54 using whole nodes
+                  1186.26238 |       128 |      1024 |             88.89 |       192 |       16.67  #  released nodes for task 46
+                  1187.73185 |       256 |       896 |             77.78 |       168 |       14.58  #  released nodes for task 48
+                  1189.46903 |       384 |       768 |             66.67 |       144 |       12.50  #  released nodes for task 50
+                  1189.58491 |       512 |       640 |             55.56 |       120 |       10.42  #  released nodes for task 49
+                  1190.65536 |       640 |       512 |             44.44 |        96 |        8.33  #  released nodes for task 47
+                  1191.11310 |       768 |       384 |             33.33 |        72 |        6.25  #  released nodes for task 52
+                  1191.90172 |       640 |       512 |             44.44 |       198 |       17.19  #  allocation for task 55 using whole nodes
+                  1192.69255 |       768 |       384 |             33.33 |       174 |       15.10  #  released nodes for task 54
+                  1192.95806 |       640 |       512 |             44.44 |       300 |       26.04  #  allocation for task 56 using whole nodes
+                  1193.26229 |       768 |       384 |             33.33 |       276 |       23.96  #  released nodes for task 53
+                  1195.04817 |       640 |       512 |             44.44 |       402 |       34.90  #  allocation for task 57 using whole nodes
+                  1195.06855 |       512 |       640 |             55.56 |       528 |       45.83  #  allocation for task 58 using whole nodes
+                  1195.93207 |       384 |       768 |             66.67 |       654 |       56.77  #  allocation for task 59 using whole nodes
+                  1196.24661 |       256 |       896 |             77.78 |       780 |       67.71  #  allocation for task 60 using whole nodes
+                  1197.13220 |       128 |      1024 |             88.89 |       906 |       78.65  #  allocation for task 61 using whole nodes
+                  1197.74764 |         0 |      1152 |            100.00 |      1032 |       89.58  #  allocation for task 62 using whole nodes
+                  1197.83238 |       128 |      1024 |             88.89 |      1008 |       87.50  #  released nodes for task 51
+                  1204.92364 |         0 |      1152 |            100.00 |      1134 |       98.44  #  allocation for task 63 using whole nodes
+                  1243.98303 |       128 |      1024 |             88.89 |      1008 |       87.50  #  released nodes for task 55
+                  1244.87811 |       256 |       896 |             77.78 |       882 |       76.56  #  released nodes for task 56
+                  1245.94702 |       128 |      1024 |             88.89 |       906 |       78.65  #  allocation for task 64 using whole nodes
+                  1246.68057 |         0 |      1152 |            100.00 |       930 |       80.73  #  allocation for task 65 using whole nodes
+                  1247.27416 |       128 |      1024 |             88.89 |       804 |       69.79  #  released nodes for task 57
+                  1247.36112 |       256 |       896 |             77.78 |       678 |       58.85  #  released nodes for task 58
+                  1247.55514 |       384 |       768 |             66.67 |       552 |       47.92  #  released nodes for task 59
+                  1248.28460 |       512 |       640 |             55.56 |       426 |       36.98  #  released nodes for task 60
+                  1249.00418 |       384 |       768 |             66.67 |       450 |       39.06  #  allocation for task 66 using whole nodes
+                  1249.18110 |       256 |       896 |             77.78 |       474 |       41.15  #  allocation for task 67 using whole nodes
+                  1249.40564 |       128 |      1024 |             88.89 |       498 |       43.23  #  allocation for task 68 using whole nodes
+                  1249.96160 |         0 |      1152 |            100.00 |       522 |       45.31  #  allocation for task 69 using whole nodes
+                  1250.46728 |       128 |      1024 |             88.89 |       396 |       34.38  #  released nodes for task 61
+                  1250.56410 |       256 |       896 |             77.78 |       270 |       23.44  #  released nodes for task 62
+                  1252.12044 |       128 |      1024 |             88.89 |       294 |       25.52  #  allocation for task 70 using whole nodes
+                  1252.22912 |         0 |      1152 |            100.00 |       318 |       27.60  #  allocation for task 71 using whole nodes
+                  1257.50290 |       128 |      1024 |             88.89 |       192 |       16.67  #  released nodes for task 63
+                  1259.20956 |         0 |      1152 |            100.00 |       216 |       18.75  #  allocation for task 72 using whole nodes
+                  1588.32625 |       128 |      1024 |             88.89 |       192 |       16.67  #  released nodes for task 64
+                  1591.84904 |       256 |       896 |             77.78 |       168 |       14.58  #  released nodes for task 68
+                  1592.01438 |       384 |       768 |             66.67 |       144 |       12.50  #  released nodes for task 66
+                  1592.51862 |       512 |       640 |             55.56 |       120 |       10.42  #  released nodes for task 67
+                  1593.71622 |       640 |       512 |             44.44 |        96 |        8.33  #  released nodes for task 65
+                  1593.89677 |       512 |       640 |             55.56 |       222 |       19.27  #  allocation for task 73 using whole nodes
+                  1594.47242 |       640 |       512 |             44.44 |       198 |       17.19  #  released nodes for task 69
+                  1595.55532 |       768 |       384 |             33.33 |       174 |       15.10  #  released nodes for task 70
+                  1597.27582 |       640 |       512 |             44.44 |       300 |       26.04  #  allocation for task 74 using whole nodes
+                  1597.49755 |       512 |       640 |             55.56 |       426 |       36.98  #  allocation for task 75 using whole nodes
+                  1597.70176 |       384 |       768 |             66.67 |       552 |       47.92  #  allocation for task 76 using whole nodes
+                  1598.83025 |       256 |       896 |             77.78 |       678 |       58.85  #  allocation for task 77 using whole nodes
+                  1599.40711 |       128 |      1024 |             88.89 |       804 |       69.79  #  allocation for task 78 using whole nodes
+                  1599.41639 |       256 |       896 |             77.78 |       780 |       67.71  #  released nodes for task 71
+                  1599.59213 |       128 |      1024 |             88.89 |       906 |       78.65  #  allocation for task 79 using whole nodes
+                  1602.51721 |       256 |       896 |             77.78 |       882 |       76.56  #  released nodes for task 72
+                  1605.67880 |       128 |      1024 |             88.89 |      1008 |       87.50  #  allocation for task 80 using whole nodes
+                  1610.71619 |         0 |      1152 |            100.00 |      1134 |       98.44  #  allocation for task 81 using whole nodes
+                  1645.80057 |       128 |      1024 |             88.89 |      1008 |       87.50  #  released nodes for task 73
+                  1647.86032 |         0 |      1152 |            100.00 |      1032 |       89.58  #  allocation for task 82 using whole nodes
+                  1648.92626 |       128 |      1024 |             88.89 |       906 |       78.65  #  released nodes for task 74
+                  1649.31964 |       256 |       896 |             77.78 |       780 |       67.71  #  released nodes for task 76
+                  1649.70936 |       384 |       768 |             66.67 |       654 |       56.77  #  released nodes for task 75
+                  1650.66273 |       256 |       896 |             77.78 |       678 |       58.85  #  allocation for task 83 using whole nodes
+                  1651.02777 |       128 |      1024 |             88.89 |       702 |       60.94  #  allocation for task 84 using whole nodes
+                  1651.43364 |         0 |      1152 |            100.00 |       726 |       63.02  #  allocation for task 85 using whole nodes
+                  1651.56773 |       128 |      1024 |             88.89 |       600 |       52.08  #  released nodes for task 77
+                  1652.64001 |       256 |       896 |             77.78 |       474 |       41.15  #  released nodes for task 79
+                  1652.70366 |       384 |       768 |             66.67 |       348 |       30.21  #  released nodes for task 78
+                  1653.26535 |       256 |       896 |             77.78 |       372 |       32.29  #  allocation for task 86 using whole nodes
+                  1654.35363 |       128 |      1024 |             88.89 |       396 |       34.38  #  allocation for task 87 using whole nodes
+                  1654.38629 |         0 |      1152 |            100.00 |       420 |       36.46  #  allocation for task 88 using whole nodes
+                  1657.69720 |       128 |      1024 |             88.89 |       294 |       25.52  #  released nodes for task 80
+                  1659.61150 |         0 |      1152 |            100.00 |       318 |       27.60  #  allocation for task 89 using whole nodes
+                  1664.83348 |       128 |      1024 |             88.89 |       192 |       16.67  #  released nodes for task 81
+                  1666.58703 |         0 |      1152 |            100.00 |       216 |       18.75  #  allocation for task 90 using whole nodes
+                  1990.48177 |       128 |      1024 |             88.89 |       192 |       16.67  #  released nodes for task 82
+                  1993.03475 |       256 |       896 |             77.78 |       168 |       14.58  #  released nodes for task 84
+                  1994.60451 |       384 |       768 |             66.67 |       144 |       12.50  #  released nodes for task 85
+                  1995.74069 |       256 |       896 |             77.78 |       270 |       23.44  #  allocation for task 91 using whole nodes
+                  1996.02486 |       384 |       768 |             66.67 |       246 |       21.35  #  released nodes for task 86
+                  1997.58019 |       512 |       640 |             55.56 |       222 |       19.27  #  released nodes for task 87
+                  1998.32113 |       384 |       768 |             66.67 |       348 |       30.21  #  allocation for task 92 using whole nodes
+                  1999.33183 |       512 |       640 |             55.56 |       324 |       28.12  #  released nodes for task 83
+                  2000.19275 |       384 |       768 |             66.67 |       450 |       39.06  #  allocation for task 93 using whole nodes
+                  2000.94379 |       512 |       640 |             55.56 |       426 |       36.98  #  released nodes for task 88
+                  2001.33831 |       384 |       768 |             66.67 |       552 |       47.92  #  allocation for task 94 using whole nodes
+                  2002.79216 |       256 |       896 |             77.78 |       678 |       58.85  #  allocation for task 95 using whole nodes
+                  2004.43044 |       128 |      1024 |             88.89 |       804 |       69.79  #  allocation for task 96 using whole nodes
+                  2004.74159 |         0 |      1152 |            100.00 |       930 |       80.73  #  allocation for task 97 using whole nodes
+                  2006.20012 |       128 |      1024 |             88.89 |       906 |       78.65  #  released nodes for task 89
+                  2009.75383 |       256 |       896 |             77.78 |       882 |       76.56  #  released nodes for task 90
+                  2013.35942 |       128 |      1024 |             88.89 |      1008 |       87.50  #  allocation for task 98 using whole nodes
+                  2016.64981 |         0 |      1152 |            100.00 |      1134 |       98.44  #  allocation for task 99 using whole nodes
+                  2047.31285 |       128 |      1024 |             88.89 |      1008 |       87.50  #  released nodes for task 91
+                  2049.74667 |       256 |       896 |             77.78 |       882 |       76.56  #  released nodes for task 92
+                  2053.38550 |       384 |       768 |             66.67 |       756 |       65.62  #  released nodes for task 93
+                  2053.67811 |       512 |       640 |             55.56 |       630 |       54.69  #  released nodes for task 94
+                  2055.46012 |       640 |       512 |             44.44 |       504 |       43.75  #  released nodes for task 95
+                  2056.98374 |       768 |       384 |             33.33 |       378 |       32.81  #  released nodes for task 96
+                  2057.16950 |       896 |       256 |             22.22 |       252 |       21.88  #  released nodes for task 97
+                  2065.77501 |      1024 |       128 |             11.11 |       126 |       10.94  #  released nodes for task 98
+                  2069.59905 |      1152 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 99

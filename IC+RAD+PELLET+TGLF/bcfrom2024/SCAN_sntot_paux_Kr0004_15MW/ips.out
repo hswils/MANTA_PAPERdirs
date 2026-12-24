@@ -1,0 +1,41 @@
+cmd = /global/common/software/atom/perlmutter/cesol/conda/dev/bin/ips.py --simulation=/pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0004_15MW/SCAN/dakota_bridge_424731.conf --platform=/global/common/software/atom/perlmutter/cesol/conda/dev/template/machine_config/perlmutter_cpu.conf --verbose --log=ips_sweep.log
+Dec 17 2026 07:27:25  Launched IPS
+Dec 17 2026 07:27:25  0 ips_dakota_dynamic connecting to IPS dakota bridge <class 'FileNotFoundError'> [Errno 2] No such file or directory
+Starting IPS 0.8.1
+IPS SLURM_NODES =  [('nid004886', 256), ('nid005363', 256), ('nid005394', 256)]
+Dec 17 2026 07:27:27  About to Create Listener /tmp/ips_dynamic_424731.tmp
+Dec 17 2026 07:27:27  Created Listener /tmp/ips_dynamic_424731.tmp
+Dec 17 2026 07:27:30  ips_dakota_dynamic received response from IPS  {'SIMSTATUS': 'ACK'}
+Dec 17 2026 07:27:30  Launched DAKOTA
+Redirecting stdout for fastran_FPP_000001_424731_0000 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0004_15MW/SCAN/fastran_FPP_000001_424731_0000.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_424731_0001 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0004_15MW/SCAN/fastran_FPP_000001_424731_0001.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Redirecting stdout for fastran_FPP_000001_424731_0002 to /pscratch/sd/h/hswils/github_repos/MANTA_DBSCANS/IC+RAD+PELLET+TGLF/bcfrom2024/SCAN_sntot_paux_Kr0004_15MW/SCAN/fastran_FPP_000001_424731_0002.out 
+Created <class 'fastran.driver.fastran_init.fastran_init'>
+Created <class 'fastran.driver.fastran_driver.fastran_driver'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Created <class 'impurity_radiation.impurity_radiation'>
+Created <class 'fastran.heating.pellet_model.pellet_model'>
+Created <class 'fastran.external.rf_ic_toric_abr_mcmd.toric'>
+Created <class 'fastran.equilibrium.efit.efit'>
+Created <class 'fastran.solver.fastran.fastran'>
+Dec 17 2026 07:28:01  Received status = END, returning from dakota_bridge.
+Dec 17 2026 07:28:01  ips_dakota_dynamic received response from IPS  {'SIMSTATUS': 'ACK'}
