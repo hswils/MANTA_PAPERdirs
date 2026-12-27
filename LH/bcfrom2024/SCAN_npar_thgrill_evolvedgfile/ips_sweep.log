@@ -1,0 +1,11 @@
+2026-10-13 17:38:20,117 FRAMEWORK       WARNING  Missing INIT specification in config file for simulation fastran_FPP_000001
+2026-10-13 17:38:20,440 FRAMEWORK       WARNING  RM: listOfNodes = [('nid006804', 128)]
+2026-10-13 17:38:20,440 FRAMEWORK       WARNING  RM: max_ppn = 128 
+2026-10-13 17:38:20,441 FRAMEWORK       WARNING  Using user set procs per node: 128
+2026-10-13 17:38:20,441 FRAMEWORK       WARNING  RM: 1 nodes and 128 processors per node
+2026-10-13 17:38:20,513 FWK_COMP_PortalBridge_3 WARNING  Missing USER_W3_DIR configuration - disabling web-visible logging
+2026-10-13 17:38:21,059 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/103109
+2026-10-13 17:38:31,728 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/103110
+2026-10-13 17:43:20,744 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/103111
+2026-10-13 17:49:16,221 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/103112
+2026-10-13 17:57:55,352 FWK_COMP_PortalBridge_3 INFO     Run Portal URL = http://lb.ipsportal.production.svc.spin.nersc.org/103113

@@ -1,0 +1,17 @@
+         the data of input file
+  the numbers of points in the r direction:129
+  the numbers of points in the z direction:129
+  the full-width of rectangle: dx=    4.550000 m
+                               dy=    8.564706 m
+  the major radius of the torus:    4.550000 m
+  the major radius of the inner edge
+  of rectangular grid:    2.248235 m
+  the vertical shift up-down symmetry plane:    0.000000 m
+  the major radius of magnetic axis:    4.780495 m
+  the vertical height of magnetic axis:    0.057502 m
+  the poloidal flux function values
+  at the magnetic axis:  -18.208143
+  and the last closed flux surface:  -11.852881
+  the toroidal magnetic field
+  at major radius of the torus:   11.000000 t
+  the toroidal curent:   0.10000000E+08 a
