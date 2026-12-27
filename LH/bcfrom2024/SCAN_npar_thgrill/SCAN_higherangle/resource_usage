@@ -1,0 +1,36 @@
+# host: perlmutter
+# total nodes: 14
+# processors per node: 128
+using accurate nodes: True
+# time (in seconds since the | available | allocated | percent allocated | processes | percent used | notes 
+#   resource manager started |           |           |                   |           |              |
+#-----------------------------------------------------------------------------------------------------------
+                     0.44896 |      1792 |         0 |              0.00 |         0 |        0.00  #  initial state of resources
+                    90.85185 |      1664 |       128 |              7.14 |         1 |        0.06  #  allocation for task 1 using whole nodes
+                    90.92841 |      1536 |       256 |             14.29 |         2 |        0.11  #  allocation for task 2 using whole nodes
+                    91.26275 |      1408 |       384 |             21.43 |         3 |        0.17  #  allocation for task 3 using whole nodes
+                    91.31531 |      1280 |       512 |             28.57 |         4 |        0.22  #  allocation for task 4 using whole nodes
+                    91.31944 |      1152 |       640 |             35.71 |         5 |        0.28  #  allocation for task 5 using whole nodes
+                    91.34111 |      1024 |       768 |             42.86 |         6 |        0.33  #  allocation for task 6 using whole nodes
+                    91.34886 |       896 |       896 |             50.00 |         7 |        0.39  #  allocation for task 7 using whole nodes
+                    92.20399 |       768 |      1024 |             57.14 |         8 |        0.45  #  allocation for task 8 using whole nodes
+                    92.38209 |       640 |      1152 |             64.29 |         9 |        0.50  #  allocation for task 9 using whole nodes
+                    92.47677 |       512 |      1280 |             71.43 |        10 |        0.56  #  allocation for task 10 using whole nodes
+                    92.47969 |       384 |      1408 |             78.57 |        11 |        0.61  #  allocation for task 11 using whole nodes
+                    92.56013 |       256 |      1536 |             85.71 |        12 |        0.67  #  allocation for task 12 using whole nodes
+                    92.62202 |       128 |      1664 |             92.86 |        13 |        0.73  #  allocation for task 13 using whole nodes
+                    92.69490 |         0 |      1792 |            100.00 |        14 |        0.78  #  allocation for task 14 using whole nodes
+                    93.41584 |       128 |      1664 |             92.86 |        13 |        0.73  #  released nodes for task 7
+                    93.68587 |       256 |      1536 |             85.71 |        12 |        0.67  #  released nodes for task 5
+                    93.76731 |       384 |      1408 |             78.57 |        11 |        0.61  #  released nodes for task 4
+                    94.30276 |       512 |      1280 |             71.43 |        10 |        0.56  #  released nodes for task 8
+                    94.33248 |       640 |      1152 |             64.29 |         9 |        0.50  #  released nodes for task 1
+                    94.39764 |       768 |      1024 |             57.14 |         8 |        0.45  #  released nodes for task 2
+                    94.51704 |       896 |       896 |             50.00 |         7 |        0.39  #  released nodes for task 6
+                    94.52852 |      1024 |       768 |             42.86 |         6 |        0.33  #  released nodes for task 3
+                    95.04221 |      1152 |       640 |             35.71 |         5 |        0.28  #  released nodes for task 12
+                    95.59547 |      1280 |       512 |             28.57 |         4 |        0.22  #  released nodes for task 10
+                    95.77545 |      1408 |       384 |             21.43 |         3 |        0.17  #  released nodes for task 11
+                    95.84249 |      1536 |       256 |             14.29 |         2 |        0.11  #  released nodes for task 14
+                    95.89287 |      1664 |       128 |              7.14 |         1 |        0.06  #  released nodes for task 9
+                    95.89344 |      1792 |         0 |              0.00 |         0 |        0.00  #  released nodes for task 13
